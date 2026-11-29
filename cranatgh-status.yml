@@ -1622,6 +1622,7 @@ ClinicalRobustPriors: 2.1-2
 ClinicalTrialSummary: 1.1.1
 ClinicalUtilityRecal: 0.1.1
 CliquePercolation: 0.4.0
+ClonalIndices: 1.0.0
 CloneSeeker: 1.0.17
 CluMP: 0.8.1
 CluMix: 2.3.1
@@ -6560,7 +6561,7 @@ PMA: 1.2-4
 PMA2: '2.1'
 PMAPscore: 0.1.1
 PMCMR: '4.4'
-PMCMRplus: 1.9.12
+PMCMRplus: 1.9.13
 PMEvapotranspiration: 0.1.0
 PML: '1.2'
 PMLE4SCR: 0.1.0
@@ -7651,7 +7652,7 @@ ROP: '1.0'
 ROSE: 0.0-4
 RObsDat: '16.03'
 ROlogit: 0.1.3
-ROpenCVLite: 4.130.0
+ROpenCVLite: 5.10.0
 ROpenDota: 0.1.2
 ROpenFIGI: 0.2.8
 ROpenWeatherMap: '1.1'
@@ -10888,6 +10889,7 @@ agriwater: 1.0.2
 agrmt: 1.42.21
 agrobox: 0.4.0
 agroclim: 0.3.0
+agroestadistica: 1.0.0
 agrostab: 0.1.0
 ags: 1.0.1
 agsemisc: 1.3-1
@@ -11050,7 +11052,7 @@ ami: 0.2.1
 aml: 0.1-1
 ammiBayes: 2.2-0
 ammistability: 0.1.4
-amorem: 1.2.0
+amorem: 1.3.0
 amp: 1.0.0
 amp.dm: 0.2.1
 amp.sim: 0.1.1
@@ -11546,6 +11548,7 @@ avotrex: 1.3.0
 avseqmc: 1.0.2
 avstrat: 0.1.1
 awdb: 0.1.5
+awe: 0.2.3
 aweSOM: '1.3'
 aweek: 1.0.3
 awinR: 0.1.0
@@ -14017,6 +14020,7 @@ constrainedKriging: 0.2-11
 constructive: 1.4.0
 contFracR: 1.2.1
 contTimeCausal: '1.1'
+contabilidados: 0.1.4
 contact: 1.2.8
 contactdata: 1.1.0
 contactsurveys: 0.2.0
@@ -14705,7 +14709,7 @@ daiquiri: 1.2.1
 daisytools: 1.0.1
 dalmatian: 1.0.0
 daltoolbox: 1.4.707
-daltoolboxdp: 1.3.767
+daltoolboxdp: 1.3.777
 dam: 0.0.1
 damAOI: '0.1'
 dampack: 1.0.2.1000
@@ -14779,6 +14783,7 @@ datadogr: 0.1.2
 datadr: 0.8.6.1
 datadriftR: 1.1.0
 dataesgobr: 1.0.0
+dataexcept: 0.4.2
 dataframe: '2.5'
 dataframeexplorer: 1.0.2
 dataframes2xls: 0.4.7
@@ -18705,6 +18710,7 @@ ggspatial: 1.1.11
 ggspec: 0.1.0
 ggspectra: 0.4.1
 ggsql: 0.5.2
+ggstackedsurv: 0.1.0
 ggstackplot: 0.4.1
 ggstance: 0.3.7
 ggstar: 1.0.6
@@ -20846,6 +20852,7 @@ jcolors: 0.0.5
 jcp: '2.0'
 jdenticon: 0.1.1
 jds.rmd: 0.3.4
+jdv: 0.1.0
 jdx: 0.1.4
 jeek: 1.1.1
 jekylldown: 0.3.4
@@ -22608,6 +22615,7 @@ mem: '2.19'
 memapp: '2.16'
 meme: 0.2.4
 memery: 0.6.0
+memga: 0.1.0
 memgene: 1.0.3
 memify: 0.1.1
 memisc: 0.99.31.8.3
@@ -26815,6 +26823,7 @@ psychNET: 0.0.4.1
 psychReport: 4.0.1
 psychTools: 2.6.4
 psychds: 0.1.0
+psychdsish: 0.2.3
 psychmeta: 2.7.0
 psychmetadata: 1.0.0
 psychnets: 0.8.2
@@ -27675,7 +27684,7 @@ rbamtools: 2.16.17
 rbart: '1.0'
 rbbnp: 1.1.0
 rbc: 0.1.1
-rbcb: 0.1.14
+rbcb: 0.2.0
 rbcc: 0.2.1
 rbch: 0.1-2
 rbcmodel: 1.0.1
@@ -28213,6 +28222,7 @@ resautonet: '1.0'
 rescomp: 1.0.0
 rescue: 1.0.3
 resde: '1.1'
+researchite: 0.1.0
 resemble: 3.0.1
 reservoir: 1.1.5
 reservoirnet: 0.3.0
@@ -28269,7 +28279,7 @@ retriever: 0.2.1
 retrocombinator: 1.0.0
 retrodesign: 0.2.2
 retroglyph: 0.0.9
-retroharmonize: 0.2.8
+retroharmonize: 0.2.9
 retrosheet: 1.1.7
 retry: 0.1.1
 reutils: 0.2.3
@@ -28896,6 +28906,7 @@ rphylotastic: 0.0.4
 rpic: 0.12.1
 rpicosat: 1.0.1
 rpinterest: 0.3.1
+rpisco: 0.1.0
 rpivotTable: 0.4.0
 rpkgkit: 0.1.7
 rplam: 1.0.2
@@ -29117,6 +29128,7 @@ rtestim: 1.0.2
 rtext: 0.1.22
 rtf: 0.4-15
 rtfbs: 0.3.15
+rtfqc: 0.1.15
 rtgstat: 0.3.6
 rticles: '0.27'
 rticulate: 2.2.0
@@ -30847,7 +30859,7 @@ spa: '2.0'
 spaAlign: 0.0.8
 spaMM: 4.7.17
 spaa: 0.2.5
-spacc: 0.11.0
+spacc: 1.0.0
 space: 0.1-1.1
 spaceExt: '1.0'
 spaceNet: '1.2'
@@ -31275,6 +31287,7 @@ ssMutPA: 0.1.2
 ssPilot: 1.0.0
 ssa: 1.3.0
 ssaBSS: 0.1.2
+ssadequacy: 0.1.0
 ssanv: '1.1'
 ssc: 2.1-0
 sscor: 0.2.1
@@ -33072,7 +33085,7 @@ trimr: 1.1.1
 trinROC: '0.7'
 trio: 2.1.1
 trioGxE: 0.1-1
-trip: 1.10.0
+trip: 1.10.1
 tripEstimation: 0.0-46
 tripaccess: 0.2.0
 tripack: 1.3-9.4
