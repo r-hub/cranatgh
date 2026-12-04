@@ -327,7 +327,7 @@ AlphaHull3D: 2.0.0
 AlphaPart: 0.9.8
 AlphaPowerHazard: 0.1.0
 AlphaSDM: 0.2.0
-AlphaSimR: 2.1.0
+AlphaSimR: 3.0.1
 AlphaVantageClient: 0.0.1
 AlteredPQR: 0.1.0
 Amelia: 1.8.3
@@ -365,7 +365,7 @@ AnnuityRIR: 1.0-0
 AnomalyScore: 0.1.3
 AntAngiCool: '1.1'
 AntAngioCOOL: '1.2'
-AntClassify: 0.3.0
+AntClassify: 0.3.3
 AntMAN: 1.1.0
 AntWeb: '0.7'
 AnthropMMD: 4.1.0
@@ -1202,7 +1202,7 @@ CDFt: '1.2'
 CDGHMM: 0.1.7
 CDLasso: '1.1'
 CDM: 8.3-14
-CDMConnector: 2.8.1
+CDMConnector: 2.9.0
 CDNmoney: 2012.4-2
 CDROM: '1.1'
 CDSE: 0.3.2
@@ -1504,7 +1504,7 @@ CausalGPS: 0.5.1
 CausalImpact: 1.4.1
 CausalKinetiX: 0.2.1
 CausalLoopAnalytics: 1.0.0
-CausalMBSTS: 0.1.1
+CausalMBSTS: 0.1.2
 CausalMetaR: 0.1.3
 CausalMixGPD: 0.8.0
 CausalModels: 0.2.1
@@ -1824,7 +1824,7 @@ CopSens: 0.1.0
 CopernicusClimate: 0.0.6
 CopernicusDEM: 1.0.5
 CopernicusDataspace: 0.0.5
-CopernicusMarine: 0.5.0
+CopernicusMarine: 0.5.1
 Copula.Markov: '2.9'
 Copula.Markov.survival: 1.0.0
 Copula.surv: '3.2'
@@ -3073,7 +3073,7 @@ FRB: 2.0-1
 FRBData: '0.3'
 FRCC: 1.1.0
 FRCI: 0.1.1
-FREEtree: 0.1.0
+FREEtree: 0.1.1
 FREG: '1.1'
 FREGAT: 1.1.0
 FREQ: '1.0'
@@ -3644,6 +3644,7 @@ GameTheory: 2.7.1
 GameTheoryAllocation: '1.0'
 GammaFrailty: 0.1.0
 GammaFrailtySPC: 0.1.0
+GammaGammaCov: 0.1.0
 GammaTest: '2.1'
 Gammareg: 3.0.1
 GapAnalysis: 2.1.1
@@ -4071,7 +4072,7 @@ HistDat: 0.2.0
 HistData: 1.1.1
 HistogramTools: 0.4.1
 HiveR: 0.4.0
-Hmisc: 5.3-1
+Hmisc: 5.3-2
 Hmsc: 3.3-7
 HoRM: 0.1.4
 HodgesTools: 1.0.0
@@ -4661,7 +4662,7 @@ LA: '2.3'
 LABTNSCPSS: 1.0.5
 LAD: 0.1.0
 LAGOSNE: 2.0.5
-LAGOtrials: 1.2.0
+LAGOtrials: 1.3.0
 LAIr: 0.3.0
 LAM: 0.7-22
 LANDD: 1.1.0
@@ -5047,7 +5048,7 @@ MAVTgsa: '1.3'
 MAZE: 0.0.2
 MAc: 1.1.1
 MAclinical: 1.0-5
-MAd: 0.8-3
+MAd: 0.8-4
 MAnorm2: 1.2.2
 MB: 0.1.1
 MBA: 0.1-3
@@ -6945,7 +6946,7 @@ PortfolioEffectEstim: '1.4'
 PortfolioEffectHFT: '1.8'
 PortfolioOptim: 1.1.1
 PortfolioTesteR: 0.1.4
-PortinariColors: 0.3.0
+PortinariColors: 0.4.0
 PosRatioDist: 1.2.1
 PosiR: 0.1.2
 PostcodesioR: 0.3.1
@@ -7655,7 +7656,7 @@ ROP: '1.0'
 ROSE: 0.0-4
 RObsDat: '16.03'
 ROlogit: 0.1.3
-ROpenCVLite: 5.10.0
+ROpenCVLite: 5.10.1
 ROpenDota: 0.1.2
 ROpenFIGI: 0.2.8
 ROpenWeatherMap: '1.1'
@@ -8093,7 +8094,7 @@ RcppStreams: 0.1.4
 RcppTN: 0.2-2
 RcppTOML: 0.2.3
 RcppThread: 2.4.0
-RcppTrust: 0.2.1
+RcppTrust: 0.2.2
 RcppTskit: 0.2.0
 RcppUUID: 1.2.0
 RcppXPtrUtils: 0.1.3
@@ -8865,7 +8866,7 @@ SPEDInstabR: '2.2'
 SPEI: 1.9.0
 SPEV: 1.0.0
 SPIAssay: 1.1.0
-SPIChanges: 0.3.0
+SPIChanges: 0.4.0
 SPIGA: 1.0.0
 SPINA: 5.1.0
 SPIn: '1.1'
@@ -8913,7 +8914,7 @@ SRTsim: 0.99.7
 SRTtools: 1.2.0
 SRscore: 0.1.2
 SSAforecast: 0.1.1
-SSBtools: 1.9.0
+SSBtools: 1.9.1
 SSDL: '1.1'
 SSDM: 0.2.11
 SSDforR: '2.5'
@@ -10204,7 +10205,7 @@ VDSM: 0.1.1
 VDSPCalibration: '1.0'
 VEwaning: '1.4'
 VEwaningVariant: '1.4'
-VFP: 1.4.4
+VFP: '1.5'
 VFS: 1.0.2
 VGAM: 1.1-14
 VGAMdata: 1.1-13
@@ -10786,7 +10787,7 @@ admetshiny: 1.1.0
 admiral: 1.5.0
 admiral.test: 0.7.0
 admiralagent: 0.1.1
-admiraldev: 1.6.0
+admiraldev: 1.6.1
 admiralmetabolic: 0.3.0
 admiralneuro: 0.3.0
 admiralonco: 1.5.0
@@ -11973,7 +11974,7 @@ betaDelta: 1.0.7
 betaMC: 1.3.4
 betaNB: 1.0.7
 betaSandwich: 1.0.9
-betaStability: 0.1.0
+betaStability: 0.2.0
 betaboost: 1.0.1
 betacal: 0.1.0
 betaclust: 1.0.5
@@ -12181,7 +12182,7 @@ bioIOT: 0.2.2
 bioLeak: 0.4.1
 bioOED: 0.2.1
 bioPN: 1.2.0
-bioRad: 0.12.0
+bioRad: 0.13.0
 bioSNR: '1.0'
 bioacoustics: 0.2.10
 bioassays: 1.0.1
@@ -12211,7 +12212,7 @@ biom: 0.3.12
 biomartr: 1.0.7
 biomes: 0.9.5
 biometrics: 1.0.4
-biometryassist: 1.5.1
+biometryassist: 1.5.2
 biomod2: 4.3-4-8
 bionetdata: '1.1'
 biopalette: 0.2.2
@@ -12610,7 +12611,7 @@ bruceR: '2026.1'
 brulee: 1.3.0
 bruneimap: 0.3.1
 brunnermunzel: '2.0'
-bruno: 0.1.0
+bruno: 1.0.0
 brvmr: 0.1.0
 brxx: 0.1.2
 bs: '1.0'
@@ -12976,7 +12977,7 @@ causalWins: 0.1.0
 causaldata: 0.1.4
 causaldef: 0.3.0
 causaldrf: 0.4.2
-causaleffect: 1.3.15
+causaleffect: 1.4.1
 causalfrag: 0.2.1
 causalgenerics: 0.1.0
 causaljudgment: 0.1.0
@@ -13182,7 +13183,7 @@ cghRA: 1.6.0
 cghseg: 1.0.5
 cglasso: 2.0.7
 cglm: '1.1'
-cgmanalysis: 3.2.0
+cgmanalysis: 3.2.1
 cgmguru: 1.3.0
 cgmquantify: 0.1.0
 cgraph: 6.0.1
@@ -13618,7 +13619,7 @@ cmR: '1.1'
 cmaRs: 0.1.4
 cmaes: 1.0-12
 cmaesr: 1.0.3
-cmahalanobis: 1.1.0
+cmahalanobis: 1.2.0
 cmbClust: 0.0.2
 cmcR: 0.1.11
 cmce: 0.1.0
@@ -13998,7 +13999,7 @@ connectcreds: 0.2.0
 connected: '1.2'
 connectedness: 0.2.2
 connections: 0.2.1
-connectivity: 0.1.0
+connectivity: 0.2.0
 connectoModa: 1.0.0
 connector: 1.0.0
 connector.databricks: 0.2.0
@@ -14989,7 +14990,7 @@ decimal: 0.1.2
 decision: 0.1.0
 decisionSupport: '1.115'
 decisionfacets: 0.2.0
-decisionpaths: 0.1.0
+decisionpaths: 0.3.0
 decisions: 0.1.1
 deckgl: 0.3.0
 deckglgeoarrow: 0.0.2
@@ -15231,7 +15232,7 @@ dgo: 0.2.15
 dgodata: 0.0.2
 dgof: 1.5.1
 dgpsi: 2.6.0
-dgraphs: 0.4.1
+dgraphs: 0.4.2
 dgtf: 0.1.1
 dgumbel: 1.0.1
 dhReg: 0.1.1
@@ -16563,7 +16564,7 @@ estbanr: 0.1.1
 estimability: 2.0.0
 estimateW: 0.2.0
 estimators: 0.8.5
-estimatr: 2.0.1
+estimatr: 2.1.0
 estimraw: 1.0.0
 estmeansd: 1.0.1
 estout: '1.2'
@@ -16638,6 +16639,7 @@ events: '0.5'
 eventstream: 0.1.1
 eventstudies: 1.2.2
 eventstudyr: 1.2.1
+eventsurvey: 0.4.2
 evesim: 1.0.0
 evgam: 1.0.3
 evgmrf: 0.1.0
@@ -16697,7 +16699,7 @@ exams.forge: 1.0.13
 exams.forge.data: 0.1.3
 exams.mylearn: '1.4'
 exams2forms: 0.2-2
-exams2ilias: 0.0.1
+exams2ilias: 0.0.2
 exams2learnr: 0.1-1
 exams2sakai: '0.4'
 exceedProb: 0.0.1
@@ -17144,7 +17146,7 @@ fdq: '0.12'
 fdrDiscreteNull: '1.4'
 fdrci: '2.4'
 fdrtool: 1.2.18
-fds: '2.0'
+fds: '2.1'
 fdth: 1.5-0
 feamiR: 0.1.0
 feasiblesize: 0.1.0
@@ -17720,7 +17722,7 @@ freewall: 1.0.0
 frenchCurve: 0.2.0
 frenchdata: 0.2.0
 freqMAP: '0.2'
-freqTLS: 0.1.0
+freqTLS: 0.2.0
 freqdist: '0.1'
 freqdistributionNogives: 0.1.1
 freqdom: 2.0.5
@@ -19240,7 +19242,7 @@ gridOT: 1.0.2
 gridSVG: 1.7-7
 griddy: 0.2.0
 gridify: 0.8.1
-gridmicrotex: 0.2.0
+gridmicrotex: 0.3.0
 gridpattern: 1.5.1
 gridsample: 0.2.1
 gridsampler: '0.6'
@@ -19621,7 +19623,7 @@ heckmanGE: 1.0.0
 heddlr: 0.6.0
 hedgedrf: 1.0.1
 hedgehog: '0.2'
-heemod: 1.1.0
+heemod: 1.1.1
 hei: 0.1.0
 heimdall: 1.5.707
 heims: 0.4.3
@@ -19683,7 +19685,7 @@ hexSticker: 0.5.1
 hexView: 0.3-4
 hexbin: 1.28.6
 hexfont: 1.0.0
-hexify: 0.9.1
+hexify: 0.9.2
 hexsession: 0.1.0
 hextri: 0.9.17
 hfhub: 0.1.2
@@ -20266,7 +20268,7 @@ igraphwalshdata: 0.1.0
 igrf: '2.0'
 ihclust: 0.1.0
 iheatmapr: 0.7.1
-iheiddown: 0.9.9
+iheiddown: 1.0.0
 ihpdr: 1.2.1
 ihs: '1.0'
 ihsMW: 1.1.1
@@ -20419,7 +20421,7 @@ inequality: 0.2.1
 inequantiles: 0.1.0
 inet: 0.1.0
 inetwork: '1.2'
-infectionIndex: 0.1.0
+infectionIndex: 0.1.1
 infectiousR: 0.1.1
 infer: 1.1.0
 inferCSN: 1.2.0
@@ -20896,7 +20898,7 @@ jmdem: 1.0.2
 jmdl: 0.3.0
 jmec: 1.0-4
 jmetrik: '1.1'
-jmotif: 1.3.2
+jmotif: 1.3.3
 jmpread: 0.1.0
 jmuOutlier: '2.4'
 jmv: 2.8.0
@@ -21596,7 +21598,7 @@ libcoin: 1.0-13
 libdeflate: 1.25-0
 libgeos: 3.11.1-3
 libimath: 3.2.2-1
-libipldr: 0.1.1
+libipldr: 0.2.0
 libopenexr: 3.4.12-6
 libproj: 8.1.0-1
 libr: 1.4.2
@@ -21679,7 +21681,7 @@ lingamr: 0.1.2
 lingdist: '1.0'
 lingglosses: 0.0.11
 lingmatch: 1.0.7
-lingtypology: 1.1.27
+lingtypology: 1.1.28
 linguisticsdown: 1.2.0
 link: 2024.4.0
 link2GI: 0.7-2
@@ -22239,6 +22241,7 @@ mapiso: 0.3.0
 maplamina: 0.1.0
 maple: 0.99.5
 maplegend: 0.6.3
+maplore: 0.1.0
 mapme.biodiversity: 0.9.6
 mapmisc: 2.1.3
 mapmixture: 1.2.0
@@ -22280,7 +22283,7 @@ mardist: 1.1.1
 marelac: 2.1.11
 marelacTeaching: '1.1'
 marg: 1.2-4
-margEVT: 0.6.0
+margEVT: 0.7.0
 margLikArrogance: '0.2'
 margaret: 0.1.4
 margie: '1.0'
@@ -22698,7 +22701,7 @@ metabolomics: 0.1.4
 metabolomicsR: 1.0.0
 metabook: 0.2-0
 metabup: 0.1.3
-metacart: 3.0.4
+metacart: 3.0.7
 metacoder: 0.3.9
 metacom: 1.5.3
 metaconfoundr: 0.1.2
@@ -24233,7 +24236,7 @@ newIMVC: 0.1.0
 newTestSurvRec: 1.0.2
 newallelic: '0.1'
 newdata: 0.1.0
-newmark: 1.14.0
+newmark: 1.14.1
 newsanchor: 0.1.1
 newscatcheR: 0.1.3
 newsmap: 0.9.2
@@ -24370,7 +24373,7 @@ nlsMicrobio: 1.0-0
 nlsem: 0.8-1
 nlshelper: '0.2'
 nlshrink: 1.0.1
-nlsic: 1.2.0
+nlsic: 1.2.2
 nlsmsn: 0.0-6
 nlsr: 2026.4.29
 nlsrk: '1.1'
@@ -25904,7 +25907,7 @@ phylopath: 1.4.0
 phylopred: 0.1.0
 phyloraster: 2.3.0
 phyloregion: 2.1.0
-phylorug: 0.1.0
+phylorug: 0.2.0
 phylosamp: 1.0.1
 phylosem: 1.1.4
 phyloseqGraphTest: 0.1.1
@@ -26566,7 +26569,7 @@ presens: 2.1.0
 presenter: 0.1.2
 presentes: 0.1.0
 preseqR: 4.0.0
-presize: 0.3.11
+presize: 0.3.14
 presmTP: 1.1.0
 presmoothedTP: 0.1.0
 press: '2.0'
@@ -27838,6 +27841,7 @@ rddapp: 1.3.3
 rdddr: 1.0.0
 rddensity: '3.0'
 rddi: 0.1.1
+rddinterf: 0.1.0
 rddtools: 2.0.3
 rde: 0.1.1
 rdecision: 1.3.1
@@ -28203,7 +28207,7 @@ represtools: 0.1.3
 reprex: 2.1.1
 reproducer: 0.7.0
 reproducible: 3.2.1
-reproducibleRchunks: 1.2.1
+reproducibleRchunks: 1.2.2
 reproducr: 0.2.0
 reproj: 0.8.0
 reproresearchR: 0.1.2
@@ -28321,7 +28325,7 @@ rfVarImpOOB: 1.0.3
 rfacebookstat: 2.17.0
 rfacts: 0.2.1
 rfair: 0.2.0
-rfars: 2.0.4
+rfars: 2.1.0
 rfbCNPJ: 0.1.1
 rfieldclimate: 0.1.1
 rfigshare: 0.3.8
@@ -28507,6 +28511,7 @@ riskSimul: 0.1.2
 riskclustr: 0.4.1
 riskdiff: 0.3.0
 riskmetric: 0.2.8
+riskpred: 1.0.1
 risks: 0.4.3
 riskscores: 1.3.1
 risksetROC: 1.0.4.1
@@ -28913,7 +28918,7 @@ rphylotastic: 0.0.4
 rpic: 0.12.1
 rpicosat: 1.0.1
 rpinterest: 0.3.1
-rpisco: 0.1.0
+rpisco: 0.1.1
 rpivotTable: 0.4.0
 rpkgkit: 0.1.7
 rplam: 1.0.2
@@ -29254,7 +29259,7 @@ rwebstat: 1.1.1
 rwetools: 0.5.0
 rwevalidate: 0.1.2
 rwfec: '0.2'
-rwhatsapp: 0.2.4
+rwhatsapp: 0.2.5
 rwicc: 0.2.0
 rwig: 0.3.0
 rwirelesscom: 1.4.3
@@ -29955,7 +29960,7 @@ seqinr: 4.2-44
 seqmagick: 0.1.9
 seqminer: '9.9'
 seqmon: '2.5'
-seqout: 0.2.8
+seqout: 0.3.0
 seqtest: 0.1-0
 seqtrie: 0.4.0
 sequence: '2.0'
@@ -30346,7 +30351,7 @@ simCAT: 1.0.1
 simDAG: 1.1.0
 simDNAmixtures: 1.1.2
 simET: 1.0.5
-simEd: 2.0.2
+simEd: 2.1.0
 simExam: 1.0.0
 simFastBOIN: 2.3.0
 simFrame: 0.5.4
@@ -30572,6 +30577,7 @@ slideimp: 1.3.0
 slider: 0.3.3
 slideview: 0.2.1
 slim: 0.1.3
+slimeta: 0.1.1
 slimrec: 0.1.0
 slippymath: 0.3.1
 slm: 1.2.0
@@ -30614,7 +30620,7 @@ smatr: 3.5-2
 smbdata: 0.2.0
 smbinning: '0.9'
 smcUtils: 0.2.2
-smcfcs: 2.0.3
+smcfcs: 2.1.0
 smco: '0.1'
 smcryptoR: 0.1.2
 smcure: '2.2'
@@ -30675,6 +30681,7 @@ smriti: 0.2.0
 smrlasso: '1.0'
 sms: 2.3.1
 smsets: 2.0.0
+smsgora: 1.0.1
 smsncut: 0.1.0
 smss: 1.0-2
 smurf: 1.1.8
@@ -30750,13 +30757,14 @@ sodium: 1.4.0
 sofa: 0.4.2
 softImpute: 1.4-3
 softbib: 0.0.2
+softcats: 1.0.0
 softclassval: 1.1.0
 softermax: 0.3.0
 softmaxreg: '1.2'
 softwareRisk: 0.3.0
 soil.spec: 2.1.4
 soilDB: 2.9.4
-soilFlux: 0.1.10
+soilFlux: 0.2.0
 soilKey: 0.9.403
 soilVAE: 0.2.0
 soilassessment: 1.3.1
@@ -31338,7 +31346,7 @@ sss: 0.2.2
 sssc: 1.0.0
 sssp: 0.1.0
 sssvcqr: 0.0.4
-sstFun: 1.0.0
+sstFun: 2.0.0
 sstModel: 1.0.0
 sstn: 1.0.2
 sstvars: 1.2.6
@@ -31389,6 +31397,7 @@ staggered: 1.2.2
 staggeredGMM: 0.2.0
 stagsynth: 0.1.0
 stam: 0.0-1
+stamp: 0.1.1
 stampr: 0.3.1
 stan4bart: 0.0-13.1
 stanSPsurv: 0.1.0
@@ -31779,7 +31788,7 @@ support.BWS2: 0.4-0
 support.BWS3: 0.2-1
 support.CEs: 0.7-0
 supportInt: '1.1'
-supportR: 1.6.1
+supportR: 1.6.2
 suppr: 1.1.0
 supreme: 1.1.0
 sur: 1.0.4
@@ -32226,7 +32235,7 @@ tcie: '0.3'
 tcl: 1.0.1
 tcltk: 0.1-1
 tcltk2: 1.6.1
-tclust: 2.2-3
+tclust: 2.2-5
 tcpl: 3.3.1
 tcplfit2: 0.1.9
 tcsinvest: 0.1.1
@@ -32775,7 +32784,7 @@ tm.plugin.europresse: 1.4.1
 tm.plugin.factiva: 1.8.1
 tm.plugin.koRpus: 0.4-2
 tm.plugin.lexisnexis: 1.4.2
-tm.plugin.mail: 0.3-2
+tm.plugin.mail: 0.3-3
 tm.plugin.webmining: '1.3'
 tm.ttni: 0.1.0
 tm1r: 1.1.8
@@ -33397,7 +33406,7 @@ umweltapir: 0.2.3
 umx: 4.80.1
 unbalanced: '2.0'
 unbalhaar: '2.1'
-uncertR: 0.1.3
+uncertR: 0.1.4
 uncertainUCDP: 0.7.6
 uncertainty: 0.3.0
 uncmbb: 0.2.2
@@ -33533,7 +33542,7 @@ uskewFactors: '2.0'
 usl: 3.0.4
 usmap: 1.0.0
 usmapdata: 1.1.0
-usportsR: 1.0.0
+usportsR: 1.1.0
 ussherR: '1.10'
 ustats: 0.1.5
 ustfd: 0.4.4
@@ -33648,6 +33657,7 @@ varian: 0.2.2
 variantspark: 0.1.1
 variationalDCM: 2.0.1
 variosig: 0.3-1
+variplex: 0.1.0
 varitas: 0.0.2
 varjmcm: 0.1.1
 varmapack: 0.2.0
@@ -33739,7 +33749,7 @@ vennabers: 1.0.0
 venneuler: 1.1-4
 vennplot: '1.0'
 venny: 0.0.4
-verbaliseR: '0.1'
+verbaliseR: 0.2.0
 verbalisr: 0.7.2
 verdadecu: 1.0.2
 verdata: 1.0.2
@@ -33980,6 +33990,7 @@ warehouseTools: 0.1.4
 warmthcompetence: 0.1.5
 warp: 0.2.3
 warpMix: 0.1.0
+waservix: 1.0.1
 washdata: 0.1.5
 washeR: 0.1.3
 washex: 1.2.0
@@ -34621,10 +34632,12 @@ zuexact: 0.1.0
 zufast: 0.1.1
 zufft: 0.1.0
 zuhtml: 0.1.1
+zuhttp: 0.1.0
 zujson: 0.1.1
 zukomp: 0.2.0
 zumime: 0.1.0
 zuproto: 0.1.1
+zusbml: 0.1.0
 zutoml: 0.1.0
 zuxml: 0.1.0
 zuyaml: 0.1.1
