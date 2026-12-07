@@ -954,7 +954,7 @@ BiasedMatch: 0.1.0
 BiasedUrn: 2.0.12
 BibPlots: 0.0.8
 BifactorIndicesCalculator: 0.2.2
-BigDataPE: 0.3.0
+BigDataPE: 0.3.1
 BigDataStatMeth: 2.0.6
 BigQuic: 1.1-13
 BigSEM: '0.2'
@@ -1524,7 +1524,7 @@ CenBAR: 0.1.1
 CensMFM: '3.1'
 CensMixReg: '3.1'
 CensRegMod: '1.0'
-CensRegSMSN: 0.0.1
+CensRegSMSN: 0.0.2
 CensSpatial: '3.6'
 Census2016: 0.2.0
 CepLDA: 1.0.0
@@ -3300,7 +3300,7 @@ FunctionalNetworks: 1.0.0
 FunnelPlotR: 0.6.0
 FusedLasso: 1.0.6
 FusedPCA: '0.2'
-FusionForests: 1.1.1
+FusionForests: 1.1.3
 FusionLearn: 0.2.1
 Fuzzy.p.value: '1.1'
 FuzzyAHP: 0.9.5
@@ -4688,7 +4688,7 @@ LCF: 1.7.0
 LCFdata: '2.0'
 LCMCR: 0.4.14
 LCMSQA: 1.0.2
-LCPA: 1.0.4
+LCPA: 1.0.5
 LCox: 0.1.0
 LDABiplots: 0.1.2
 LDAShiny: 1.1.0
@@ -6138,7 +6138,7 @@ NonParRolCor: 0.8.0
 NonProbEst: 0.2.4
 NonlinearDiD: 0.2.0
 NonlinearRDD: 0.0.4
-NonlinearTSA: 0.5.0
+NonlinearTSA: 0.5.1
 NonpModelCheck: '4.1'
 Nonpareil: 3.5.3
 NormData: '1.2'
@@ -6282,7 +6282,7 @@ OmnibusFisher: '1.0'
 OmopConstructor: 0.3.0
 OmopIndices: 0.3.0
 OmopOnSpark: 0.1.0
-OmopSketch: 1.1.1
+OmopSketch: 1.1.2
 OmopStudyBuilder: 0.1.1
 OmopViewer: 0.8.0
 OnAge: 1.0.2
@@ -7970,7 +7970,7 @@ RcmdrPlugin.DoE: 0.12-6
 RcmdrPlugin.EACSPIR: 0.2-3
 RcmdrPlugin.EBM: 1.0-10
 RcmdrPlugin.EHESsampling: '2.0'
-RcmdrPlugin.EZR: '1.70'
+RcmdrPlugin.EZR: '1.71'
 RcmdrPlugin.EcoVirtual: '1.0'
 RcmdrPlugin.Export: 0.3-1
 RcmdrPlugin.FactoMineR: '1.8'
@@ -8029,7 +8029,7 @@ Rcope: 1.0.0
 Rcplex: 0.3-8
 Rcpp: 1.1.2
 Rcpp11: 3.1.2.0.1
-RcppAMGCL: 0.1.0
+RcppAMGCL: 0.1.1
 RcppAPT: 0.0.10
 RcppAlgos: 2.10.5
 RcppAnnoy: 0.0.23
@@ -8052,7 +8052,7 @@ RcppColors: 0.6.0
 RcppDE: 0.1.9
 RcppDL: 0.0.5
 RcppDPR: 0.1.10
-RcppDate: 0.0.8
+RcppDate: 0.0.9
 RcppDist: 0.1.1.1
 RcppDynProg: 0.2.1
 RcppEigen: 0.5.0.1-1
@@ -8128,7 +8128,7 @@ Rdsdp: 1.0.6
 Rdsm: 2.1.1
 Rdta: 1.0.1
 Rdtq: '0.1'
-Rduckhts: 2.0.2.0.1.1
+Rduckhts: 2.1.0.0.1.2
 Rduino: '0.1'
 Rduinoiot: 0.1.0
 Rdune: 1.1.2
@@ -9875,7 +9875,7 @@ TempleMetrics: 1.2.0
 Temporal: 0.3.0.2
 TemporalForest: 0.1.4
 TemporalGSSA: 1.0.1
-TemporalHazard: 1.3.0
+TemporalHazard: 1.4.0
 TemporalModelR: 0.3.0
 Tendril: 2.0.4
 TensorClustering: 1.0.2
@@ -10070,7 +10070,7 @@ TwoRegression: 1.1.1
 TwoSampleCalImpute: 0.1.0
 TwoSampleTest.HD: '1.2'
 TwoStepCLogit: 1.2.6
-TwoStepSDFM: 0.3.1
+TwoStepSDFM: 0.3.2
 TwoTimeScales: 1.3.1
 TwoWayFEWeights: 2.1.0
 TwoWaySurvival: '2.2'
@@ -10786,7 +10786,7 @@ adklakedata: 0.7.1
 adlaplace: 0.7.5
 adlift: 1.4-6
 admetshiny: 1.1.0
-admiral: 1.5.0
+admiral: 1.6.1
 admiral.test: 0.7.0
 admiralagent: 0.1.1
 admiraldev: 1.6.1
@@ -10827,7 +10827,7 @@ aebdata: 0.1.7
 aeddo: 0.1.1
 aedl: 0.1.0
 aedseo: 1.2.0
-aelab: 1.1.3
+aelab: 1.2.0
 aemo: 0.4.3
 aersn: 0.2.3
 aesopR: 0.1.0
@@ -10858,7 +10858,7 @@ ag5Tools: 0.0.3
 agRee: 0.5-3
 agce: '1.2'
 agcounts: 0.7.0
-agecrypt: 0.1.1
+agecrypt: 0.1.2
 ageg: 1.0.0
 agena.ai: 1.1.2
 agenticr: 0.3.3
@@ -11600,7 +11600,7 @@ bRacatus: 2.0.0
 bReeze: 0.4-4
 bSi: 1.0.0
 bSims: 0.3-3
-bWGR: 2.2.19
+bWGR: 2.2.20
 baRcodeR: 0.1.7
 baRulho: 2.2.0
 babar: '1.0'
@@ -13055,7 +13055,7 @@ cdCAT: 0.1.0
 cda: 2.0.0
 cdata: 1.2.1
 cdb: 0.0.1
-cdcanthro: 0.6.0
+cdcanthro: 0.7.0
 cdcatR: 1.0.7
 cdcfluview: 0.9.4
 cdcsis: 2.0.5
@@ -14222,7 +14222,7 @@ countytimezones: 1.0.0
 countyweather: 0.1.0
 coupling: '0.1'
 couplr: 2.0.0
-courieR: 0.3.1
+courieR: 0.3.2
 coursekata: 0.21.0
 covBM: 0.1.0
 covKCD: '0.1'
@@ -15525,7 +15525,7 @@ dna: 2.1-2
 dnafractal: 0.0.2
 dnapath: 0.7.6
 dnc: '1.2'
-dndR: 3.1.1
+dndR: 3.1.2
 dnet: 1.1.7
 dng: 1.0.0
 dnn: 0.0.8
@@ -16789,7 +16789,7 @@ extrafrail: '1.15'
 extraoperators: 0.4.0
 extras: 0.10.0
 extrasteps: 0.3.1
-extraterrestrial: 0.1.0
+extraterrestrial: 0.2.0
 extremeIndex: 0.0.3
 extremeStat: 1.5.12
 extremefit: 1.1.0
@@ -18398,7 +18398,7 @@ getDTeval: 0.0.2
 getLattes: 1.0.0
 getMet: 0.3.2
 getPass: 0.2-4
-getProxy: '1.13'
+getProxy: 1.14.4
 getRad: 0.4.1
 getTBinR: 0.7.1
 getable: 1.0.3
@@ -18573,7 +18573,7 @@ gghilbertstrings: 0.3.3
 gghinton: 0.1.0
 gghist: 0.1.0
 gghotelling: 0.2.1
-gghourglass: 0.0.3
+gghourglass: 0.0.4
 ggicons: 0.1.0
 ggimage: 0.3.8
 ggimg: 0.1.2
@@ -20247,7 +20247,7 @@ ifaTools: '0.23'
 ifctools: 0.3.6
 ife: 0.2.5
 ifit: 1.0.0
-ifo: 0.3.2
+ifo: 0.3.3
 ifpd: 0.1.0
 ifs: 0.1.10
 ifultools: 2.0-26
@@ -20901,7 +20901,7 @@ jmdem: 1.0.2
 jmdl: 0.3.0
 jmec: 1.0-4
 jmetrik: '1.1'
-jmotif: 1.3.3
+jmotif: 1.4.0
 jmpread: 0.1.0
 jmuOutlier: '2.4'
 jmv: 2.8.0
@@ -21334,7 +21334,7 @@ lande: 0.1.0
 landest: '1.2'
 landform: 0.3.0
 landgraph: 0.0.4
-landmaRk: 0.1.3
+landmaRk: 0.1.4
 landmap: 0.0.13
 landmarked: 0.2.0
 landmix: '1.0'
@@ -22141,7 +22141,7 @@ madsim: 1.2.1
 maestro: 1.4.0
 mafR: 1.1.14
 mafs: 0.0.3
-magclass: 7.5.0
+magclass: 7.7.1
 magentabook: 0.1.1
 magi: 1.2.5
 magic: 1.6-1-1
@@ -22302,7 +22302,7 @@ marimekko: 0.1.0
 marindicators: 1.0.0
 marinepredator: 0.0.1
 marinespeed: 0.1.0
-mariposa: 0.7.4
+mariposa: 0.7.5
 mark: 0.9.0
 markdown: '2.1'
 markdownInput: 0.1.2
@@ -22324,13 +22324,13 @@ marlod: 0.2.3
 marmap: 1.0.12
 marp: 0.1.1
 marqLevAlg: 2.0.8
-marquee: 1.4.0
+marquee: 1.4.1
 marradistrees: '1.0'
 mars: 0.6.1
 marsearth: 0.0.0
 marsrad: 1.0.1
 marsruntime: 0.0.0
-mas: '0.4'
+mas: 0.4.1
 masc: 0.1.0
 mascarade: 0.4.3
 mascot: 0.1.0
@@ -22565,7 +22565,7 @@ meanr: 0.1-6
 meanscore: 1.0-6
 meantables: 0.1.2
 measles: 0.2.0
-measr: 2.0.1
+measr: 2.1.0
 measuRing: 0.5.2
 measureR: 0.0.7
 measurementProtocol: 0.1.1
@@ -22618,7 +22618,7 @@ melidosData: 1.0.7
 mellio: 1.1.0
 melodi: 1.2.1
 melody: 0.4.7
-melt: 1.11.4
+melt: 1.12.0
 meltr: 1.0.2
 meltt: 0.4.3
 melviewr: 0.0.1
@@ -22919,7 +22919,7 @@ midfieldr: 1.0.3
 midi: 0.2.0
 midnight: 0.3.0
 midoc: 1.0.0
-midr: 0.6.1
+midr: 0.7.0
 midrangeMCP: 3.1.3
 miebl: 0.1.0
 miesmuschel: 0.0.4-3
@@ -23046,7 +23046,7 @@ misskappa: 3.0.0
 missknn: 1.2.0
 missoNet: 1.5.1
 misspi: 0.1.1
-missr: 2.1.0
+missr: 2.2.0
 mistat: 2.0.4
 mistr: 0.0.6
 mistral: 2.2.4
@@ -23230,7 +23230,7 @@ mlt.docreg: 1.1-15
 mltest: 1.0.3
 mltools: 0.3.5
 mlts: 2.0.1
-mlumr: 0.2.1
+mlumr: 0.2.2
 mlvocab: '0.1'
 mlxR: 4.2.0
 mma: 10.8-1
@@ -23525,7 +23525,7 @@ mpem: 0.1.0
 mph: '0.9'
 mpindex: 0.3.1
 mpitbR: 1.0.1
-mplot: 1.0.6
+mplot: 1.1.0
 mplusParallel.automation: 0.0.1.1
 mpm: 1.0-23
 mpmaggregate: 0.2.6
@@ -24279,7 +24279,7 @@ nhlscrapr: 1.8.1
 nhm: 0.1.2
 nhppp: 1.1.1
 nhs.predict: 1.4.0
-nhsbsa: 0.1.0
+nhsbsa: 0.1.1
 nhscancerwaits: 1.0.2
 nhsnumber: 0.1.2
 nhstplot: 1.4.2
@@ -24776,7 +24776,7 @@ oec: 2.7.8
 oecdoda: 0.2.0
 oeis.tools: 0.3.1
 oeli: 0.8.0
-oem: 2.1.0
+oem: 2.1.1
 oenb: 0.1.0
 oes: 1.0.0
 oesir: 0.3.2
@@ -25047,7 +25047,7 @@ ordcrm: 1.0.0
 orddom: '3.1'
 orderanalyzer: 1.0.1
 orderbook: '1.03'
-ordered: 0.2.1
+ordered: 0.2.2
 orderedLasso: 1.7.1
 ordering: 0.7.0
 orderly: 2.0.3
@@ -25658,7 +25658,7 @@ pedtricks: 0.5.0
 peeky: 0.1.0
 peermodels: 0.10.3
 pegas: '1.4'
-pegs: '0.3'
+pegs: '0.4'
 pell: 0.1.0
 pema: 0.1.5
 pempi: 1.0.0
@@ -28254,7 +28254,7 @@ reslr: 0.2.0
 resmush: 1.0.3
 resourcecode: 0.5.5
 resourcecodedata: 1.0.0
-resourcer: 1.5.2
+resourcer: 1.6.0
 respR: 2.3.4
 resper: 0.3.2
 respirometry: 2.0.2
@@ -28606,7 +28606,7 @@ rlmstudio: 0.4.1
 rlo: 0.3.2
 rlog: 0.2.0
 rlowdb: 0.2.0
-rlppinv: 2.0.0
+rlppinv: 3.1.0
 rly: 1.7.8
 rmBayes: 0.1.16
 rmRNAseq: 0.1.0
@@ -28640,7 +28640,7 @@ rmdshower: 2.1.1
 rmdwc: 0.3.1
 rmedsem: 1.1.0
 rmerec: 0.1.1
-rmet: 0.4.0
+rmet: 0.5.0
 rmeta: '3.0'
 rmetalog: 1.0.3
 rmetasim: 3.1.14
@@ -28663,7 +28663,7 @@ rmoriebricklayer: 1.1.1
 rmoriedata: 0.4.3
 rmp: '2.2'
 rmpw: 0.0.7
-rms: 8.2-1
+rms: 8.3-0
 rms.gof: '1.0'
 rmsBMA: 0.3.0
 rmsMD: 1.0.1
@@ -28776,6 +28776,7 @@ robustsae: 0.1.0
 robustsur: 0.0-8
 robusttseq: 0.1.0
 robustvarComp: 0.1-7
+robview: 0.1.0
 robvis: 0.3.1
 rocNIT: '1.0'
 rocTools: 0.1.3
@@ -29165,7 +29166,7 @@ rtkore: 1.6.13
 rtkpp: 0.9.2
 rtlr: 0.1.0
 rtmpinv: 3.1.0
-rtmpinvi: 2.0.0
+rtmpinvi: 3.1.0
 rtmpt: 2.1-1
 rtms: 0.2.0
 rtmsEcho: 0.2.4
@@ -29790,7 +29791,7 @@ secfile: 0.1.1
 secr: 5.6.1
 secrdesign: 2.10.4
 secret: 1.1.0
-secretbase: 1.3.1
+secretbase: 1.4.0
 secrettext: 0.1.0
 secrfunc: 1.1.4
 secrlinear: 1.2.5
@@ -30410,6 +30411,7 @@ similarityRichards: 0.5.0
 similr: 1.0.0
 simitation: 0.0.7
 simlandr: 0.4.1
+simling: 0.1.0
 simmer: 4.4.7
 simmer.bricks: 0.2.2
 simmer.plot: 0.1.19
@@ -30508,7 +30510,7 @@ sitools: '1.4'
 sitree: 0.1-15
 sitreeE: 0.0-10
 sitrep: 0.4.1
-sits: 1.5.4
+sits: 2.0.0
 sitsfeats: 0.0.1
 sivipm: 1.1-4.2
 sivirep: 1.0.1
@@ -31354,7 +31356,7 @@ sss: 0.2.2
 sssc: 1.0.0
 sssp: 0.1.0
 sssvcqr: 0.0.4
-sstFun: 2.0.0
+sstFun: 2.0.1
 sstModel: 1.0.0
 sstn: 1.0.2
 sstvars: 1.2.6
@@ -31868,7 +31870,7 @@ surveydata: 0.2.8
 surveydown: 1.4.0
 surveyeditor: '1.0'
 surveyexplorer: 0.2.0
-surveyframe: 0.4.2
+surveyframe: 0.4.3
 surveygraph: 1.0.0
 surveynnet: 1.0.1
 surveyoutliers: '0.1'
@@ -32455,7 +32457,7 @@ tgver: 0.3.0
 thaipdf: 0.1.2
 thames: 0.1.2
 thamesblock: 0.1.0
-thamesmix: 0.1.4
+thamesmix: 0.1.5
 thangldKANr: 0.1.0
 thankr: 1.0.0
 theRefdate: 1.1.0
@@ -32580,7 +32582,7 @@ tidygeocoder: 1.0.6
 tidygraph: 1.3.1
 tidyheatmaps: 0.2.1
 tidyhte: 1.0.4
-tidyhydat: 1.0.1
+tidyhydat: 1.0.2
 tidyimpute: 0.1.0
 tidyindex: 0.1.0
 tidyinftheo: 0.2.1
@@ -33301,7 +33303,7 @@ twangRDC: '1.0'
 twbparser: 0.5.1
 twc: 0.0.2
 twdtw: 1.1-0
-tweedie: 3.2.2
+tweedie: 3.3.1
 tweedieDistr: 0.2.0
 tweenr: 2.0.3
 tweet2r: '1.1'
@@ -33667,7 +33669,7 @@ varian: 0.2.2
 variantspark: 0.1.1
 variationalDCM: 2.0.1
 variosig: 0.3-1
-variplex: 0.1.0
+variplex: 0.1.1
 varitas: 0.0.2
 varjmcm: 0.1.1
 varmapack: 0.2.0
