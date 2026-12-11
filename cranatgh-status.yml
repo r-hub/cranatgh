@@ -222,7 +222,7 @@ ATmet: 1.2.1
 AUC: 0.3.2
 AUCRF: '1.1'
 AUKtest: 0.1.0
-AURMC: 0.5.0
+AURMC: 0.6.0
 AUtests: '0.99'
 AV1R: 0.1.4.1
 AVGAS: 0.1.0
@@ -3433,7 +3433,7 @@ GGEBiplots: 0.1.3
 GGIR: 3.4-0
 GGIRread: 1.2.0
 GGMM: 1.0.1
-GGMncv: 2.1.2
+GGMncv: 2.1.3
 GGMnonreg: 1.0.0
 GGMridge: '1.5'
 GGMselect: 0.1-12.7.1
@@ -5389,7 +5389,7 @@ MSCCT: 1.0.2
 MSCMT: 1.4.4
 MSCquartets: '3.3'
 MSCsimtester: '1.2'
-MSEtool: 3.7.6
+MSEtool: 4.0.0
 MSG: '0.9'
 MSGARCH: '2.51'
 MSGARCHelm: 0.1.0
@@ -5985,7 +5985,7 @@ NNLM: 0.4.3
 NNMIS: 1.0.1
 NNMoMo: 0.1.0
 NNPreg: 0.1.0
-NNS: '14.2'
+NNS: '14.3'
 NNTbiomarker: 0.29.11
 NNbenchmark: 3.2.0
 NO.PING.PONG: 0.1.9.1
@@ -6304,7 +6304,7 @@ OneArmTTE: '1.0'
 OneHandClapping: '1.5'
 OneR: '2.2'
 OneSampleLogRankTest: 0.9.2
-OneSampleMR: 0.2.0
+OneSampleMR: 0.2.1
 OneShotEM: 0.1.0
 OneStep: 0.9.4
 OneTwoSamples: 1.3-0
@@ -6974,7 +6974,7 @@ PowerfulMaxEigenpair: 0.1.1
 PrInDT: 2.0.3
 PracTools: '1.8'
 PracticalEquiDesign: 0.0.3
-PreKnitPostHTMLRender: 0.1.0
+PreKnitPostHTMLRender: 0.1.2
 PreProcess: 3.1.10
 PreProcessRecordLinkage: 1.0.1
 PreProcessing: 0.1.0
@@ -7027,7 +7027,7 @@ ProcMod: 1.0.8
 ProcessCapabilityR: 0.1.0
 ProduceR: '1.4'
 ProfessR: 2.4-3
-ProfileGLMM: 1.2.0
+ProfileGLMM: 1.2.1
 ProfileLadder: 0.2.2
 ProfileLikelihood: '1.3'
 ProfoundData: 0.2.1
@@ -8042,7 +8042,7 @@ RcppArmadillo: 15.8.0-1
 RcppArray: 0.3.1
 RcppBDT: 0.2.8
 RcppBessel: 1.0.1
-RcppBigIntAlgos: 1.1.0
+RcppBigIntAlgos: 1.1.1
 RcppBlaze: 1.0.2
 RcppCCTZ: 0.2.14
 RcppCGAL: 6.2.1.1
@@ -9198,7 +9198,7 @@ SimComp: '3.6'
 SimCop: 0.7.4
 SimCorMultRes: 1.9.0
 SimCorrMix: 0.1.1
-SimDesign: '2.28'
+SimDesign: '2.29'
 SimDissolution: 0.1.0
 SimEUCartelLaw: 1.0.4
 SimEngine: 1.4.0
@@ -9429,7 +9429,7 @@ SportMiner: 0.1.0
 SportsAnalytics: '0.2'
 SportsTour: 0.1.0
 SpotSampling: 0.1.0
-Spower: 0.7.1
+Spower: '0.8'
 SppTrend: '0.5'
 SpuriousMemory: 1.0.0
 SqlRender: 1.20.0
@@ -10216,7 +10216,7 @@ VEwaning: '1.4'
 VEwaningVariant: '1.4'
 VFP: '1.5'
 VFS: 1.0.2
-VGAM: 1.1-14
+VGAM: 1.1-15
 VGAMdata: 1.1-13
 VGAMextra: 0.0-9
 VHDClassification: '0.3'
@@ -10226,7 +10226,7 @@ VICmodel: 0.1.2
 VIF: '1.0'
 VIFCP: '1.2'
 VIGoR: 1.1.5
-VIM: 7.3.1
+VIM: 7.5.1
 VIMGUI: 0.10.0
 VIMPS: '1.0'
 VIMean: 0.1.0
@@ -11481,7 +11481,7 @@ auk: 0.10.0
 aum: 2024.6.19
 aurelius: 0.8.4
 aurin: 0.6.0
-aurora: 0.1.12
+aurora: 0.1.13
 ausOpenData: 0.1.0
 ausPH: 1.1.1
 ausplotsR: 2.0.5
@@ -11513,7 +11513,7 @@ autocogs: 0.1.5
 autodb: 3.3.1
 autoencoder: '1.1'
 autogam: 0.1.0
-autograph: 1.3.0
+autograph: 1.3.1
 autoharp: 0.4.0
 autohd: 0.1.0
 autohrf: 1.1.3
@@ -12138,7 +12138,7 @@ billboard: 0.1.0
 billboarder: 0.5.2
 bim: 1.01-5
 bimetallic: '1.0'
-bimets: 4.1.2
+bimets: 4.2.0
 bimixt: '1.0'
 bin2norm: 0.1.2
 binGroup: 2.2-3
@@ -12154,7 +12154,7 @@ binaryTimeSeries: 1.0.2
 binb: 0.0.8
 binda: 1.0.4
 bindata: 0.9-24
-bindr: 0.1.3
+bindr: 0.2.0
 bindrcpp: 0.2.4
 binequality: 1.0.4
 binest: 0.3-1
@@ -12676,7 +12676,7 @@ btergm: 1.11.1
 btf: '1.2'
 btml: 0.4.0
 btrm: 0.2.0
-btw: 1.5.0
+btw: 1.5.1
 bubbleHeatmap: 0.1.1
 bubblyr: 0.1.2
 bucky: 1.0.7
@@ -12983,7 +12983,7 @@ causalDisco: 1.3.0
 causalHyperGraph: 0.1.0
 causalMGM: 0.1.1
 causalMed: 0.1.4
-causalOT: '1.1'
+causalOT: 1.1.1
 causalPAF: 1.2.5
 causalQual: 1.0.0
 causalSLSE: 0.4-2
@@ -13294,7 +13294,7 @@ chickn: 1.2.3
 childdevdata: 1.1.0
 childesr: 0.3.0
 childeswordfreq: 0.2.0
-childfree: 0.0.6
+childfree: 0.0.7
 childhoodmortality: 0.3.0
 childpen: 0.2.3
 childsds: 0.9.11
@@ -14464,7 +14464,7 @@ crt2power: 1.2.2
 crtests: 0.2.1
 crul: 1.6.0
 crumble: 0.1.2
-crunch: 1.31.3
+crunch: 1.31.4
 crunchy: 0.3.3
 cruts: '1.1'
 crwbmetareg: '1.0'
@@ -14607,7 +14607,7 @@ curves: 0.4.0
 curvetest: '2.2'
 curvir: 0.1.1
 cusna: 0.1.1
-cusp: 2.3.8
+cusp: 2.3.9
 custom.gauss.quad: 1.0.0
 customLayout: 0.3.2
 customiser: 0.1.1
@@ -14696,7 +14696,7 @@ dHSIC: '2.2'
 dLagM: 1.1.13
 dMod: 1.0.2
 dMrs: 1.0.0
-dPCP: 2.0.3
+dPCP: 3.0.0
 dQTG.seq: 1.0.2
 dRiftDM: 0.3.3
 dSTEM: 2.0-1
@@ -15337,7 +15337,7 @@ diffusionMap: 1.2.0
 diffusr: 0.1.4
 diffval: 1.2.0
 diffviewer: 0.1.2
-diffwrap: 0.6-3
+diffwrap: 0.6-4
 digeR: '1.3'
 digest: 0.6.39
 digiNORM: 0.1.0
@@ -15566,7 +15566,7 @@ docdescriptR: 2020.1.0
 docinfeR: 2020.1.0
 dockViewR: 0.3.0
 docker: 0.0.2
-dockerfiler: 1.0.0
+dockerfiler: 1.0.3
 docket: '1.33'
 docketscape: 0.1.0
 docknitr: 1.0.1
@@ -16536,7 +16536,7 @@ ernest: 1.2.5
 ernm: 1.0.5
 erp.easy: 1.1.0
 erpR: 0.2.0
-erplots: 0.2.1
+erplots: 0.2.2
 err: 0.2.0
 erratum: 2.2.0
 errint: '1.0'
@@ -17549,7 +17549,7 @@ fmx: 0.2.0
 fnets: 0.1.6
 fntl: 0.1.3.2
 foba: '0.1'
-focus: 0.1.11
+focus: 0.1.12
 focusedMDS: 1.3.3
 foghorn: 1.6.2
 foieGras: 0.7-6
@@ -17558,7 +17558,7 @@ folda: 0.2.1
 foldedt: '1.0'
 folderfun: 0.1.4
 folders: 0.1.0
-folio: 1.5.1
+folio: 1.6.0
 fomantic.plus: 0.1.0
 fonctionr: 0.5.1
 fontBitstreamVera: 0.1.1
@@ -17587,7 +17587,7 @@ forcis: 1.0.1
 foreSIGHT: 2.0.0
 foreach: 1.5.2
 forecTheta: 3.0.3
-forecast: 9.0.2
+forecast: 9.1.0
 forecastADAPT: 0.1.0
 forecastHybrid: 5.1.22
 forecastLSW: 1.1.1
@@ -19670,7 +19670,7 @@ helminthR: 1.0.10
 helpr: 0.1.2.2
 helsinki: 1.0.6
 hemat: 1.1.3
-hemispheR: 1.2.0
+hemispheR: 1.3.0
 henna: 0.8.5
 heplots: 1.8.7
 hera: 0.1.1
@@ -21086,7 +21086,7 @@ kendallRandomWalks: 0.9.4
 kendallknight: 1.0.1
 kequate: 1.6.4
 kerDAA: 0.1.1
-kerSeg: '1.1'
+kerSeg: 1.1.1
 kerTests: 0.1.4
 keras: 2.16.1
 keras3: 1.5.1
@@ -21462,7 +21462,7 @@ lazysql: 0.1.3
 lazytrade: 0.5.4
 lba: 2.4.52
 lbaModel: 0.2.9.2
-lbfgs: 1.2.1.2
+lbfgs: 1.2.4
 lbfgsb3: 2015-2.13.1
 lbfgsb3c: 2026-3.5
 lbiassurv: '1.1'
@@ -21640,7 +21640,7 @@ libsoc: 0.7.3
 libstable4u: 1.0.5
 libstableR: 1.0.2
 licoread: 0.3.0
-lidR: 4.3.3
+lidR: 4.3.4
 lidaRtRee: 4.0.9
 lievens: 0.0.1
 lifeR: 1.0.3
@@ -22005,7 +22005,7 @@ lpda: 1.2.3
 lpdensity: 3.0.1
 lphom: 0.3.5-7
 lpint: '2.1'
-lpirfs: 0.2.5
+lpirfs: 0.2.6
 lpjmlkit: 1.0.11
 lpl: '0.16'
 lplyr: 0.1.12
@@ -22757,7 +22757,7 @@ metagroup: 1.0.2
 metaheur: 0.2.0
 metaheuristicOpt: 2.0.0
 metainc: 0.2-1
-metainsight: 7.1.0
+metainsight: 7.2.0
 metajam: 0.3.2
 metalabr: 1.0.0
 metalcor: 1.0.5
@@ -23076,7 +23076,7 @@ misskappa: 3.0.0
 missknn: 1.2.0
 missoNet: 1.5.1
 misspi: 0.1.1
-missr: 2.3.0
+missr: 2.3.1
 mistat: 2.0.4
 mistr: 0.0.6
 mistral: 2.2.4
@@ -23340,7 +23340,7 @@ mod: 0.1.3
 mod09nrt: '0.14'
 mod2rm: 0.2.1
 modACDC: 2.0.1
-modEvA: '3.47'
+modEvA: '3.49'
 modMStates: 0.0.1
 modMax: '1.1'
 modQR: 0.1.3
@@ -23659,7 +23659,7 @@ msgr: 1.1.2
 msgtools: 0.2.7
 mshap: 0.1.0
 msig: '1.0'
-msigdbr: 26.1.1
+msigdbr: 26.2.0
 msir: '1.4'
 mskcc.oncotree: 0.1.1
 msltrend: '1.0'
@@ -26531,7 +26531,7 @@ pqrfe: '1.3'
 prCGGM: 0.2.0
 prLogistic: 2.0.2
 prWarp: 1.0.1
-praatpicture: 1.9.0
+praatpicture: 1.10.0
 prabclus: 2.3-5
 pracma: 2.4.6
 pracpac: 0.2.0
@@ -26583,7 +26583,7 @@ predint: 2.3.0
 predkmeans: 0.1.1
 predmicror: 1.3.2
 predmixcor: 1.1-1
-predtools: 0.0.3
+predtools: 0.0.5
 predtoolsTS: 0.1.1
 pref: 0.4.0
 prefeR: 0.1.3
@@ -27790,7 +27790,7 @@ rcamelspe: 0.1.0
 rcane: '1.0'
 rcanvec: 0.2.1
 rcarbon: 1.5.2
-rcartocolor: 2.1.2
+rcartocolor: 2.2.0
 rcatfish: 1.0.5
 rcausim: 0.1.1
 rcbalance: 1.8.8
@@ -27921,7 +27921,7 @@ rdtLite: '1.4'
 rdtools: 0.1.0
 rdwd: 1.9.17
 rdwplus: 1.0.1
-rdyncall: 0.10.2
+rdyncall: 0.10.3
 re: 0.1.0
 re2: 0.1.4
 re2r: 0.2.0
@@ -28252,7 +28252,7 @@ representr: 0.1.6
 represtools: 0.1.3
 reprex: 2.1.1
 reproducer: 0.7.0
-reproducible: 3.2.1
+reproducible: 3.3.0
 reproducibleRchunks: 1.2.2
 reproducr: 0.2.0
 reproj: 0.8.0
@@ -29014,6 +29014,7 @@ rqlm: 4.5-1
 rqmcmb2: 1.0.2-1
 rqti: 1.4.0
 rqualify: 1.2.0
+rquasar: 0.1.0
 rquery: 1.5.1
 rquest: 1.1.1
 rquiz: 1.0.0
@@ -29405,7 +29406,7 @@ saeHB.panel: 0.1.1
 saeHB.panel.beta: 0.1.5
 saeHB.spatial: 0.1.1
 saeHB.twofold: 0.1.2
-saeHB.unit: 0.1.0
+saeHB.unit: 0.2.0
 saeHB.zinb: 0.1.1
 saeME: 1.3.1
 saeMSPE: '1.4'
@@ -29665,7 +29666,7 @@ schoRsch: '1.11'
 schoenberg: 2.0.3
 scholar: 1.0.1
 scholid: 0.3.0
-scholidonline: 0.2.0
+scholidonline: 0.3.0
 schoolmath: 0.5.1
 schrute: 1.0.1
 schtools: 0.4.1
@@ -29956,7 +29957,7 @@ sensR: 1.5-4
 sense: 1.2.0
 senseR: 0.1.0
 sensemakr: 0.1.6
-senseweight: 0.0.1
+senseweight: 0.0.2
 sensiPhy: 0.8.5
 sensibo.sky: 1.0.0
 sensitivity: 1.31.0
@@ -30157,7 +30158,7 @@ shidashi: 0.3.1
 shide: 0.4.0
 shiftR: '1.6'
 shinipsum: 0.1.1
-shiny: 1.15.0
+shiny: 1.16.0
 shiny.benchmark: 0.1.1
 shiny.blueprint: 0.3.0
 shiny.destroy: 0.1.0
@@ -30248,7 +30249,7 @@ shinybootstrap2: 0.2.1
 shinybrms: 1.8.1
 shinybrowser: 1.0.0
 shinybusy: 0.4.0
-shinychat: 0.5.0
+shinychat: 0.5.1
 shinycroneditor: 1.0.0
 shinycssloaders: 1.1.0
 shinycustomloader: 0.9.0
@@ -30274,7 +30275,7 @@ shinyjqui: 0.4.1
 shinyjs: 2.1.1
 shinykanban: 0.0.1
 shinylight: '1.3'
-shinylive: 0.5.0
+shinylive: 0.6.0
 shinyloadtest: 1.2.1
 shinylogs: 0.2.1
 shinymanager: 1.2.0
@@ -32127,7 +32128,7 @@ syskern: R2000.6-1
 syslognet: 0.1.2.1
 sysreqr: 0.1.0
 systemfit: 1.1-30
-systemfonts: 1.3.5
+systemfonts: 1.3.6
 systemicrisk: 0.4.3
 syt: 0.5.0
 syuzhet: 1.0.7
@@ -32611,7 +32612,7 @@ tidyedgar: 1.0.1
 tidyestimate: 1.1.1
 tidyextreme: 1.0.0
 tidyfast: 0.4.0
-tidyfault: 0.1.0
+tidyfault: 0.2.0
 tidyfinance: 1.0.0
 tidyfit: 0.7.4
 tidyformula: 0.1.0
@@ -32676,7 +32677,7 @@ tidyseurat: 0.8.10
 tidysmd: 0.2.1
 tidyspec: 0.1.0
 tidysq: 1.2.3
-tidystata: 0.4.2
+tidystata: 0.4.3
 tidystats: 0.7.1
 tidystopwords: 0.9.1
 tidystringdist: 0.1.6
@@ -32884,7 +32885,7 @@ toOrdinal: 1.4-0.0
 toRvik: 1.1.1
 toaster: 0.5.5
 toastui: 0.4.1
-tobit.mean: 0.1.0
+tobit.mean: 0.2.0
 tobit1: 0.1-3
 todor: 0.1.3
 toeclim: 0.1.0
@@ -33765,7 +33766,7 @@ vcov: 0.0.1
 vcpen: '1.9'
 vcr: 2.1.0
 vcrpart: 1.0-7
-vctrs: 0.7.3
+vctrs: 0.7.4
 vctsfr: 0.1.1
 vcvComp: 1.0.3
 vdar: 0.1.3-2
