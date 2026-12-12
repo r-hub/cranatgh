@@ -668,7 +668,7 @@ BOG: '2.0'
 BOIN: 2.7.2
 BOJ: 0.3.4
 BOLDNODE: 1.0.2
-BOLDconnectR: 1.0.3
+BOLDconnectR: 1.0.4
 BOP2FE: 1.0.3
 BORG: 0.3.1
 BORT: 0.1.0
@@ -2814,7 +2814,7 @@ EnvExpInd: 0.1.0
 EnvNJ: 0.1.3
 EnvNicheR: '1.5'
 EnvRtype: 0.1.3
-EnvStats: 4.0.0
+EnvStats: 4.0.1
 EnviroPRA: '1.0'
 EnviroPRA2: 1.0.1
 EnviroStat: 0.4-2
@@ -5144,7 +5144,7 @@ MDgof: 1.3.0
 MDimNormn: 0.8.0
 MDplot: 1.0.1
 MEAanalysis: 0.1.0
-MECfda: 0.2.1
+MECfda: 0.3.0
 MED: 0.1.0
 MEDITS: 0.1.7
 MEDesigns: 1.0.1
@@ -5428,6 +5428,7 @@ MTAR: 0.1.1
 MTDrh: 0.1.0
 MTE: 1.2.1
 MTGS: 0.1.0
+MTIT: 1.0.0
 MTLR: 0.2.2
 MTLRF: 1.0.0
 MTPS: 1.0.2
@@ -6343,7 +6344,7 @@ OptHoldoutSize: 0.1.0.3
 OptInterim: 3.0.1
 OptM: 0.1.9
 OptOR: 0.1.0
-OptOTrials: 1.1.0
+OptOTrials: 1.1.1
 OptSig: '2.2'
 OptSurvCutR: 0.11.1
 OptiQuantR: 0.0.1
@@ -7723,6 +7724,7 @@ RRRR: 1.1.1
 RRTCS: 0.0.4
 RRate: '1.0'
 RRedshiftSQL: 0.1.2
+RResult: 0.1.1
 RRgeo: 0.0.6
 RRmorph: 0.0.2
 RRphylo: 3.0.2
@@ -7813,7 +7815,7 @@ RTFBoost: 0.1.0
 RTIGER: 2.1.0
 RTL: 1.3.9
 RTLknitr: 1.1.1
-RTMB: '2.0'
+RTMB: '3.0'
 RTMBdist: 1.2.1
 RTOMO: 1.1-6
 RTSA: 0.2.2
@@ -8806,6 +8808,7 @@ SMMT: 1.2.0
 SMNCensReg: '3.1'
 SMNlmec: 1.0.3
 SMOARIMA: 0.1.1
+SMORE: 0.2.0
 SMOTEWB: 1.2.6
 SMPracticals: 1.4-3.2
 SMR: 2.1.0
@@ -9451,7 +9454,7 @@ Stack: 2.0-1
 StackImpute: 0.1.0
 StagedChoiceSplineMix: 1.0.0
 StakeholderAnalysis: '1.2'
-StanHeaders: 2.39.1.1
+StanHeaders: 2.39.2
 StanMoMo: 1.2.0
 StandardizeText: '1.0'
 Stat2Data: 2.0.1
@@ -9565,7 +9568,7 @@ SurfaceMesh: 0.1.2
 SurfaceReconstruction: 0.1.0
 SurfaceTortoise: 2.0.1
 SurprisalAnalysis: 3.0.1
-Surrogate: 3.4.5
+Surrogate: 3.4.6
 SurrogateBMA: '1.0'
 SurrogateOutcome: '1.2'
 SurrogateParadoxTest: '2.2'
@@ -10737,7 +10740,7 @@ adaptivetau: 2.3-2
 adaptr: 1.5.0
 adaptsmoFMRI: '1.2'
 adarvmapsr: 0.1.20
-adas.utils: 1.5.0
+adas.utils: 1.5.1
 adass: 1.0.1
 adbcdrivermanager: 0.25.0
 adbcpostgresql: 0.25.0
@@ -10791,7 +10794,7 @@ adjustedcranlogs: 0.1.0
 adjustr: 0.2.0
 adk: 1.0-2
 adklakedata: 0.7.1
-adlaplace: 0.7.5
+adlaplace: 0.8.0
 adlift: 1.4-6
 admetshiny: 1.1.0
 admiral: 1.6.1
@@ -10921,7 +10924,7 @@ ahull3D: 1.0.0
 ahw: 0.1.0
 ai: 1.0.4.44
 aiDIF: 0.3.0
-aiEvalR: 0.1.0
+aiEvalR: 0.2.0
 aiRly: 0.1.0
 aiRthermo: 1.2.2
 aibd: 0.1.9
@@ -11064,7 +11067,7 @@ amerifluxr: 1.0.0
 amerika: 0.1.1
 ami: 0.2.1
 aml: 0.1-1
-ammiBayes: 2.2-0
+ammiBayes: 2.2-1
 ammistability: 0.1.4
 amorem: 1.3.0
 amp: 1.0.0
@@ -11291,7 +11294,7 @@ arfima: 1.8-2
 arg: 0.2.1
 argminCS: 1.1.0
 argo: 3.0.3
-argoFloats: 1.0.10
+argoFloats: 1.0.11
 argon2: 0.4-0
 argonDash: 0.2.5
 argonR: 0.2.0
@@ -12405,7 +12408,7 @@ bnRep: 0.0.6
 bnclassify: 0.4.8
 bndesr: 1.0.4
 bndovb: '1.1'
-bnlearn: 5.2.1
+bnlearn: '5.3'
 bnma: 1.6.1
 bnmonitor: 0.2.2
 bnnSurvival: 0.1.5
@@ -13337,7 +13340,7 @@ chromatographR: 0.4.4
 chromer: '0.10'
 chromoMap: 4.1.1
 chromoR: '1.0'
-chromote: 0.5.1
+chromote: 0.6.0
 chromseq: 0.1.3
 chron: 2.3-63
 chronicle: '0.3'
@@ -13601,6 +13604,7 @@ clusterPower: 0.7.0
 clusterRepro: '0.9'
 clusterSEs: 2.6.6
 clusterSim: 0.51-6
+clusterTrack: 0.1.5
 clusterWebApp: 0.1.3
 clusterability: 0.2.3.0
 clusteredMSM: 0.1.0
@@ -14247,7 +14251,7 @@ covafillr: 0.4.4
 covalchemy: 1.0.0
 covatest: 1.2.5
 covdepGE: 1.0.1
-coveR2: 1.1.0
+coveR2: 1.2.0
 coveffectsplot: 1.0.7
 covequal: 0.1.0
 covercorr: 1.1.0
@@ -14351,7 +14355,7 @@ cqrReg: 1.2.1
 cquad: '2.3'
 cr17: 0.1.0
 crackR: 0.3-9
-craftgrn: 0.1.7
+craftgrn: 0.2.0
 cragg: 0.0.1
 cramR: 0.1.1
 cramer: 0.9-4
@@ -14588,7 +14592,7 @@ cureAssess: 0.1.0
 curephEM: 0.3.2
 cureplots: 1.1.1
 curesurv: 0.1.2
-curl: 8.2.0
+curl: 8.3.0
 curlconverter: 0.7.0
 currencyapi: 0.1.0
 currentSurvival: '1.1'
@@ -15006,7 +15010,7 @@ decimal: 0.1.2
 decision: 0.1.0
 decisionSupport: '1.115'
 decisionfacets: 0.2.0
-decisionpaths: 0.3.0
+decisionpaths: 0.4.0
 decisions: 0.1.1
 deckgl: 0.3.0
 deckglgeoarrow: 0.0.2
@@ -16646,7 +16650,7 @@ evclass: 2.0.2
 evclust: 2.0.3
 evd: 2.3-7.1
 evdbayes: 1.1-3
-eve: '1.1'
+eve: '1.2'
 evenBreak: '1.0'
 event: 1.1.2
 event.chart: '2.0'
@@ -17244,7 +17248,7 @@ fgitR: 0.2.0
 fgls: 0.1.0
 fglsnet: '1.1'
 fgm: '1.0'
-fgof: 0.3-0
+fgof: 0.3-1
 fgpt: '2.3'
 fgui: 1.0-8
 fheatmap: 1.0.1
@@ -17293,7 +17297,7 @@ filterNHP: 0.1.2
 filters: 0.3.1
 filters.trade: 0.0.1
 filterviewR: '0.11'
-filtro: 0.2.0
+filtro: 0.2.1
 finalfit: 1.1.0
 finalsize: 0.2.1
 financial: '0.2'
@@ -17419,7 +17423,7 @@ flare: '1.8'
 flars: '1.0'
 flashCard: 0.1.0
 flashClust: 1.1-4
-flashier: 1.0.7
+flashier: 1.0.63
 flashlight: 1.0.0
 flashlighttext: 0.1.0
 flashr: 0.3.0
@@ -18051,7 +18055,7 @@ gaoptim: '1.1'
 gap: 1.15.3
 gap.datasets: 0.0.6
 gapclosing: 1.0.3
-gapfill: 0.9.6-1
+gapfill: 0.9.6-2
 gapmap: 1.0.0
 gapminder: 1.0.1
 garchmodels: 0.1.1
@@ -18751,9 +18755,10 @@ ggstratify: 0.2.0
 ggstream: 0.1.0
 ggstudent: 0.1.2
 ggsubplot: 0.3.2
-ggsurveillance: 0.5.2
+ggsurveillance: 0.5.3
 ggsurvey: 1.0.0
 ggsurvfit: 1.2.1
+ggswim: 0.1.0
 ggswissmaps: 0.1.2
 ggtaichi: 0.3.0
 ggtangle: 0.1.6
@@ -18998,7 +19003,7 @@ gmp: 0.7-5.1
 gmpoly: 1.1.0
 gmresls: 0.2.3
 gms: 0.31.2
-gmsp: 1.1.1
+gmsp: 1.2.0
 gmt: 2.0.3
 gmtFD: 0.1.0
 gmum.r: 0.2.1
@@ -19201,7 +19206,7 @@ graphicalVAR: 0.4.1
 graphicsQC: 1.0-8
 graphite: '1.1'
 graphkernels: 1.6.1
-graphlayouts: 1.3.0
+graphlayouts: 1.3.1
 graphon: 0.3.6
 graphonmix: 0.1.1
 graphpcor: 0.1.25
@@ -19233,6 +19238,7 @@ grec: 1.6.4
 greed: 0.6.2
 greekLetters: 1.0.4
 greeks: 1.5.6
+greenAlgoR: 0.3.0
 greenR: 0.0.1.8
 greenSD: 0.2.2
 greenbook: 0.2.0
@@ -19337,7 +19343,7 @@ grwat: '0.1'
 gsClusterDetect: 1.0.1
 gsDesign: 4.0.0
 gsDesign2: 1.2.0
-gsDesignNB: 0.4.0
+gsDesignNB: 1.0.0
 gsDesignTune: 0.1.0
 gsEasy: '1.5'
 gsMAMS: 0.7.2
@@ -19949,7 +19955,7 @@ htree: 2.0.0
 hts: 6.0.3
 htsDegenerateR: 0.1.0
 htsr: 2.1.7
-httk: 3.0.0
+httk: 3.0.1
 httkexamples: 0.0.1
 httpRequest: 0.0.11
 httpcache: 1.2.0
@@ -20350,6 +20356,7 @@ imgpalr: 0.4.0
 imgrec: 0.1.4
 imguR: 1.0.3
 imgw: 0.3.0
+imisr: 0.1.0
 iml: 0.11.4
 immcp: 1.0.3
 immer: 1.5-13
@@ -20614,6 +20621,7 @@ intradayModel: 0.0.1
 intrinsicDimension: 1.2.0
 intrinsicFRP: 2.1.0
 intrinsicKappa: '0.1'
+introTree: 0.1.0
 introgress: 1.2.3
 intrval: 1.0-0
 intsel: 1.0.1
@@ -20787,7 +20795,7 @@ istatR: 0.1.0
 isva: '1.10'
 italy: 0.1.0
 itan: 3.1.1
-itcSegment: '1.0'
+itcSegment: '2.0'
 itdr: 2.0.1
 iteRates: '3.1'
 itemanalysis: '1.1'
@@ -21243,6 +21251,7 @@ kolmim: '1.0'
 koma: 0.4.0
 komadown: 0.2.0
 komaletter: 0.5.1
+komparedf: 0.1.0
 konfound: 1.0.3
 konya: 0.1.0
 koopman.dmd: 0.2.2
@@ -21352,7 +21361,7 @@ lambda.tools: 1.0.9
 lambdaTS: 2.0.0
 lambdastar: 0.8.2
 lambdr: 1.2.5
-lame: 1.4.3
+lame: 1.4.4
 laminr: 1.3.2
 lamle: 0.3.1
 lamme: 0.0.1
@@ -22624,6 +22633,7 @@ mediacloudr: 0.1.0
 mediateP: 0.2.0
 mediation: 4.5.1
 mediationsens: 0.0.3
+mediawall: 0.1.0
 medicalcoder: 0.10.0
 medicaldata: 0.2.0
 medicalrisk: '1.3'
@@ -23895,6 +23905,7 @@ mutoss: 0.1-14
 mutossGUI: 0.1-12
 muttest: 0.3.0
 mutualinf: 2.0.4
+muxpack: 0.1.0
 mvBayes: 1.2.3
 mvDFA: 0.0.4
 mvGPS: 1.2.2
@@ -24368,7 +24379,7 @@ nlgm: '1.0'
 nlirms: 3.4.4
 nlist: 0.5.0
 nlive: 0.8.0
-nlme: 3.1-172
+nlme: 3.1-173
 nlmeODE: '1.1'
 nlmeU: 0.71.7
 nlmeVPC: '2.8'
@@ -24907,6 +24918,7 @@ ons: 0.1.5
 onsr: 1.0.2
 onsvplot: 0.3.2
 onsvtables: 0.1.0
+ontlr: 1.1.0
 ontoFAST: 1.0.0
 ontologics: 0.7.4
 ontologyIndex: '2.12'
@@ -25084,7 +25096,7 @@ orderbook: '1.03'
 ordered: 0.2.2
 orderedLasso: 1.7.1
 ordering: 0.7.0
-orderly: 2.0.3
+orderly: 2.0.5
 orders: 0.1.8
 orderstats: 0.1.0
 ordgam: 0.9.1
@@ -26362,6 +26374,7 @@ pomodoro: 3.8.0
 pomp: '6.5'
 pompom: 0.2.1
 pompp: 0.1.3
+pons: 0.1.1
 poobly: 0.1.2
 pooh: 0.3-2
 pool: 1.0.5
@@ -26749,7 +26762,7 @@ prolific.api: 0.5.2
 prolsirm: 0.1.1
 prome: 4.0.2.5
 promethee123: 0.1.0
-promis2eq5d: 0.1.0
+promis2eq5d: 0.1.1
 promises: 1.5.0
 promor: 0.2.3
 promote: 1.1.1
@@ -28535,7 +28548,7 @@ rintrojs: 0.3.4
 rio: 1.3.1
 rioja: 1.0-7
 rioplot: 1.1.2
-riot: 1.2.0
+riot: 1.2.2
 rip.opencv: 0.3-1
 ripa: 2.0-2
 ripc: 1.0.0
@@ -28587,7 +28600,7 @@ rjd3bench: 3.2.0
 rjd3bridge: 0.1.0
 rjd3filters: 2.4.0
 rjd3highfreq: 3.0.1
-rjd3jars: 0.0.6
+rjd3jars: 0.0.7
 rjd3production: 1.2.0
 rjd3providers: 3.9.0
 rjd3qr: 0.4.2
@@ -28915,7 +28928,7 @@ roughnet: 1.0.1
 roughrf: '1.0'
 roughsf: 1.0.0
 round: 0.21-0.2
-roundRobinR: 2.0.0
+roundRobinR: 2.0.1
 roundhouse: 0.0.2
 roundr: 1.0.0
 roundwork: 0.2.0
@@ -29849,7 +29862,7 @@ see: 0.15.0
 seeclickfixr: 1.1.0
 seecolor: 0.2.0
 seedCCA: '3.1'
-seededlda: 1.5.0
+seededlda: 1.5.1
 seedr: 0.3.0
 seedreg: 1.0.3
 seeds: 0.9.1
@@ -30121,6 +30134,7 @@ shadow: 0.7.1
 shadowVIMP: 1.0.3
 shadowr: 0.0.2
 shadowtext: 0.1.6
+shadshiny: 0.4.0
 shallot: 0.4.10
 shaman: 2.1.1
 shannon: 0.2.0
@@ -30173,7 +30187,7 @@ shiny.pwa: 0.2.1
 shiny.react: 0.4.0
 shiny.reglog: 0.5.2
 shiny.router: 0.3.1
-shiny.semantic: 0.5.1
+shiny.semantic: 0.5.2
 shiny.tailwind: 0.2.2
 shiny.telemetry: 0.3.2
 shiny.webawesome: 1.0.0
@@ -31189,6 +31203,7 @@ spiderbar: 0.2.5
 spiders: '1.2'
 spifa: 0.1.0
 spikeSlabGAM: 1.1-21
+spikedGLHT: 0.1.0
 spikes: '1.1'
 spikeslab: 1.1.6
 spima: 0.2.0
@@ -33102,7 +33117,7 @@ treefit: 1.0.3
 treeglia: 1.0.1
 treeheatr: 0.2.3
 treehunt: 0.0.2
-treelayout: 0.1.1
+treelayout: 0.1.2
 treelet: '1.1'
 treeman: 1.1.4
 treemap: 2.4-4
@@ -33220,7 +33235,7 @@ tsahr: 0.2.8.17
 tsallisqexp: 0.9-5
 tsapp: 1.0.4
 tsaux: 1.0.2
-tsbox: 0.4.2
+tsbox: 0.4.3
 tsbridge: '1.1'
 tsbugs: 1.2.1
 tsc: 1.0-3
@@ -34697,6 +34712,7 @@ zufast: 0.1.1
 zufft: 0.2.0
 zuhtml: 0.1.1
 zuhttp: 0.1.1
+zuid: 0.1.0
 zujson: 0.1.1
 zukomp: 0.2.0
 zumime: 0.1.0
