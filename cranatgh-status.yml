@@ -200,6 +200,7 @@ ARpLMEC: 2.4.1
 ASGS.foyer: 0.3.3
 ASICS: 1.0.1
 ASIP: 0.4.9
+ASLncR: 0.1.1
 ASML: 1.1.1
 ASMap: 1.1-0
 ASMbook: 1.0.2
@@ -619,6 +620,7 @@ BKBreed: 0.3.2
 BKMutate: 0.1.0
 BKP: 0.3.1
 BKPC: 1.0.2
+BKPTR: 0.1.0
 BKQualit: 0.1.1
 BKT: 0.1.2
 BKTR: 0.2.0
@@ -900,7 +902,7 @@ BayesianPlatformDesignTimeTrend: 1.2.3
 BayesianPower: 0.2.3
 BayesianQDM: 1.1.0
 BayesianReasoning: 0.4.3
-BayesianTools: 0.1.9
+BayesianTools: 0.2.0
 BayesianTrial: 0.1.0
 Bayesianbetareg: '1.2'
 Bayesiangammareg: 0.1.1
@@ -1163,6 +1165,7 @@ CATkit: 3.3.3
 CAVIAR: 1.4-1
 CAWaR: 0.0.2
 CAbiplot: 0.1.0
+CAfA: '0.5'
 CAinterprTools: 1.1.0
 CAs: 0.25-2
 CAscaling: '1.0'
@@ -1686,6 +1689,7 @@ CohortContrast: 1.0.0
 CohortCosts: 0.6.1
 CohortExplorer: 0.1.0
 CohortGenerator: 1.1.1
+CohortHonestDiD: 1.1.1
 CohortIncidence: 4.2.0
 CohortMethod: 6.0.3
 CohortPathways: 0.0.1
@@ -2409,6 +2413,7 @@ DirectEffects: '0.3'
 DirectStandardisation: '1.3'
 DirectedClustering: 1.0.0
 Directional: '8.1'
+Directionalkernel: '1.0'
 DirichletRF: 0.2.0
 DirichletReg: 0.7-4
 DisHet: 1.0.0
@@ -2513,7 +2518,7 @@ DynComm: 2020.1.6
 DynCount: 0.2.0
 DynForest: 1.2.0
 DynMSR: 0.1.2
-DynNom: '5.1'
+DynNom: '6.0'
 DynTxRegime: '4.16'
 DynaRankR: 1.1.0
 DynamicDistribution: '1.1'
@@ -2558,7 +2563,7 @@ EDCimport: 0.7.0
 EDE: 0.4.0
 EDFIR: '1.0'
 EDFtest: 0.1.0
-EDI: 1.0.2
+EDI: 1.0.5
 EDISON: 1.1.2
 EDIutils: 3.0.1
 EDMeasure: 1.2.0
@@ -4246,6 +4251,7 @@ IMWatson: 0.5.0
 IMaGES: 0.1.1
 IMak: 2.1.2
 IMmailgun: 0.1.2
+INARGPcens: 0.1.0
 INCATome: '1.0'
 INCVCommunityDetection: 0.1.0
 INDperform: 0.2.2
@@ -4780,6 +4786,7 @@ LOGIT: '1.3'
 LOMAR: 0.5.2
 LOPART: 2024.6.19
 LOST: 2.1.5
+LPAKSVR: 0.1.0
 LPBkg: '1.2'
 LPCM: 0.47-6
 LPDynR: 1.0.5
@@ -4846,6 +4853,7 @@ LW1949: 1.1.0
 LWFBrook90R: 0.6.3
 LZeroSpikeInference: 1.0.3
 LaF: 0.8.6
+LaMPDGP: 0.1.0
 LaMa: 3.1.0
 LabApplStat: 1.4.4
 LabRS: 0.2.1
@@ -4939,6 +4947,7 @@ LinkedGASP: '1.0'
 LinkedMatrix: 1.4.0
 LipidMS: 3.1.3
 LipidMSdata: 1.0.0
+LipidRT: 0.1.0
 LipidomicsR: 0.3.6
 LipinskiFilters: 1.0.1
 LitFetchR: 1.1.1
@@ -5250,7 +5259,7 @@ MLDAShiny: 0.1.0
 MLDAShiny2: 0.1.0
 MLDS: 0.5.1
 MLDataR: 1.0.1
-MLE: '2.0'
+MLE: '2.1'
 MLEP: 0.0-3
 MLEce: 2.1.0
 MLEcens: 0.1-7.1
@@ -5789,7 +5798,7 @@ MortHump: '0.2'
 MortalityGaps: 1.0.7
 MortalityLaws: 3.0.0
 MortalitySmooth: 2.3.4
-MortalityTables: 2.0.5
+MortalityTables: 2.0.6
 MosaiClusteR: 0.1.4
 MotilityLab: 0.2-5
 MovieSpider: '1.0'
@@ -5986,7 +5995,7 @@ NNLM: 0.4.3
 NNMIS: 1.0.1
 NNMoMo: 0.1.0
 NNPreg: 0.1.0
-NNS: '14.3'
+NNS: 14.3.1
 NNTbiomarker: 0.29.11
 NNbenchmark: 3.2.0
 NO.PING.PONG: 0.1.9.1
@@ -6784,7 +6793,7 @@ PathoFMPred: 0.1.0
 PathwaySpace: 1.5.3
 PathwayVote: 0.1.3
 PatientGenerator: 0.2.5
-PatientLevelPrediction: 6.7.1
+PatientLevelPrediction: 6.8.0
 PatientProfiles: 1.6.1
 PatternClass: 2.0.1
 Patterns: '1.7'
@@ -7287,6 +7296,7 @@ RArcInfo: 0.4-12
 RAthena: 2.6.3
 RAtmosphere: '1.1'
 RBBR: 0.1.0
+RBBayes: 1.0.0
 RBE3: '1.1'
 RBF: 2.1.1
 RBGL: 1.28.0
@@ -8047,7 +8057,7 @@ RcppBessel: 1.0.1
 RcppBigIntAlgos: 1.1.1
 RcppBlaze: 1.0.2
 RcppCCTZ: 0.2.14
-RcppCGAL: 6.2.1.1
+RcppCGAL: 6.2.1.2
 RcppCNPy: 0.2.15
 RcppCWB: 0.6.11
 RcppCensSpatial: 1.0.0
@@ -8345,6 +8355,7 @@ Rmosek: 1.3.5
 Rmpfr: 1.1-3
 Rmpi: 0.7-4.1
 Rmst: 0.0.3
+Rmxdat: 0.1.1
 Rnanoflann: 0.0.3
 Rnaught: 0.1.0
 RnavGraph: 0.1.8
@@ -8623,6 +8634,7 @@ SCORPION: 1.3.4
 SCORPIUS: 1.0.10
 SCOUTer: 1.0.0
 SCPME: '1.0'
+SCPRT: 0.1.0
 SCRABBLE: 0.0.1
 SCRIP: 1.0.0
 SCRSELECT: 1.3-3
@@ -9019,6 +9031,7 @@ Sample.Size: '1.0'
 SampleCore: 0.1.0
 SampleSelectR: 1.0.0
 SampleSize4ClinicalTrials: 0.2.3
+SampleSizeCalc: 3.1.3
 SampleSizeCalculator: 0.1.0
 SampleSizeDiagnostics: 0.1.1
 SampleSizeMeans: 1.2.3
@@ -9055,6 +9068,7 @@ ScreenClean: 1.0.1
 ScriptMapR: 0.0.3
 SdeaR: 1.1.1
 SeBR: 1.1.0
+SeMiLLa: 2.12.6
 SeaGraphs: 0.1.4
 SeaSondeR: 0.2.8
 SeaVal: 1.2.0
@@ -10758,6 +10772,7 @@ addinslist: 0.5.0
 additive: 1.0.1
 additiveDEA: '1.1'
 additivityTests: 1.1-4.2
+addr: 2.1.0
 addreg: '3.0'
 ade4: 1.7-24
 ade4TkGUI: 0.3.4
@@ -10838,6 +10853,7 @@ aebdata: 0.1.7
 aeddo: 0.1.1
 aedl: 0.1.0
 aedseo: 1.2.0
+aeflab: 0.1.0
 aelab: 1.2.0
 aemo: 0.4.3
 aersn: 0.2.3
@@ -11205,6 +11221,7 @@ apor: 0.1.1
 appRiori: 0.0.7
 appac: 4.0.3
 apparent: '1.1'
+appauth: 0.10.0
 appeears: '1.2'
 appell: 0.0-4
 appkitr: 2.0.0.5
@@ -12742,6 +12759,7 @@ bysykkel: 0.3.1
 bytescircle: 1.1.2
 bzinb: 1.0.8
 c060: 0.5-0
+c14: 0.2.0
 c14bazAAR: 1.2.0
 c212: 1.0.1
 c2c: 0.1.0
@@ -13252,7 +13270,7 @@ cheatR: 1.2.1-1
 cheatmap: 1.0.0
 cheatsheet: 0.1.2
 cheb: '0.3'
-chebpol: 2.1-2
+chebpol: 3.0.0
 checkCLI: '1.0'
 checkLuhn: 1.1.0
 checkarg: 0.1.0
@@ -13432,7 +13450,7 @@ cladoRcpp: 0.15.1
 clam: 2.6.3
 clampSeg: 1.3-1
 clap: 0.1.0
-clarabel: 0.11.3
+clarabel: 0.11.4
 clarifai: 0.4.2
 clarify: 0.2.4
 clarkeTest: 0.2.0
@@ -13515,6 +13533,7 @@ clinCompare: 1.0.0
 clinDR: 2.5.3
 clinDataReview: 1.6.2
 clinPK: 0.13.0
+clinRval: 0.1.2
 clinTrialData: 0.1.4
 clinUtiDNA: '1.0'
 clinUtils: 0.2.2
@@ -13680,6 +13699,7 @@ cnd: 0.2.0
 cndplantanalysis: 1.0.2
 cnefetools: 0.4.0
 cnmap: 0.1.2
+cnmarket: 0.3.0
 cnmlcd: 1.2-0
 cns: 0.1.0
 cnum: 0.1.5
@@ -14412,6 +14432,7 @@ crminer: 0.4.0
 crmn: 0.0.22
 crn: '1.1'
 crochet: 2.3.0
+croissant: 0.0.1
 cromwellDashboard: 0.5.1
 cronR: 0.6.5
 crone: 0.1.1
@@ -14777,7 +14798,7 @@ data.tree: 1.2.0
 data.validator: 0.2.1
 data.world: 1.2.2
 data360r: 1.0.9
-data4health: 0.1.1
+data4health: 0.1.2
 dataCompare: 1.0.5
 dataCompareR: 0.1.4
 dataMaid: 1.4.2
@@ -14903,6 +14924,7 @@ dbMC: 1.0.0
 dbMatrix: 0.2.0
 dbProject: 0.1.2
 dbSpatial: 0.1.4
+dbVisuals: 0.1.0
 dbWebForms: 0.1.0
 dbacf: 0.2.8
 dbarts: 0.9-34
@@ -15689,8 +15711,10 @@ drawer: 0.2.0.1
 drawsample: 1.0.2
 drc: 4.0-0
 drcSeedGerm: 1.0.1
+drcTMB: 0.1.0
 drcarlate: 1.2.0
 drclust: 0.1.1
+drcmd: 0.1.0
 drcte: 1.0.65
 drda: 2.0.5
 dream: 2.1.5
@@ -16351,7 +16375,7 @@ engsoccerdata: 0.1.5
 enhancedTtest: 0.1.0
 enhancer: 1.1.2
 enigma: 0.3.0
-enmSdmX: 1.2.12
+enmSdmX: 1.2.14
 enmpa: 0.2.6
 ennet: 0.2.2
 enpls: 6.1.1
@@ -16586,6 +16610,7 @@ estar: 2.0-0
 estatapi: 0.4.0
 estats: '1.1'
 estbanr: 0.1.1
+esteva: 0.6.0
 estimability: 2.0.0
 estimateW: 0.2.0
 estimators: 0.8.5
@@ -16613,6 +16638,7 @@ etrm: 1.0.1
 etrunct: '0.1'
 etseed: 0.1.0
 etsi: '1.0'
+etvar: 0.1.0
 etwfe: 0.6.2
 euaiact: 0.1.1
 eudata: 0.1.3
@@ -16717,6 +16743,7 @@ exactcond: 0.2.0
 exactextractr: 0.10.1
 exactmaxsel: 1.0-4
 exactmeta: 1.0-2
+exactr: 0.1.2
 exametrika: 2.3.1
 examly: '0.5'
 exampletestr: 1.7.3
@@ -16851,7 +16878,7 @@ ezrsurvey: 0.7.1
 ezsim: 0.5.5
 ezsummary: 0.2.1
 f1dataR: 2.0.1
-f1pits: 1.4.0
+f1pits: 1.4.1
 fANCOVA: 0.6-1
 fArma: '3042.81'
 fAssets: '4023.85'
@@ -17543,6 +17570,7 @@ fmpapi: 1.0.1
 fmpcloudr: 0.1.7
 fmri: 1.9.12.1
 fmriAR: 0.3.2
+fmridesign: 0.7.0
 fmrihrf: 0.5.0
 fmriqa: 0.5.0
 fmrs: 1.0-9
@@ -17641,6 +17669,7 @@ forgeX: 1.0.0
 forgts: 0.0.1
 fork: 1.2.4
 form.model: 0.7.0
+form.references: 0.4.0
 formatBibtex: 0.1.1
 formatR: '1.14'
 formatdown: 0.2.0
@@ -18002,6 +18031,7 @@ galvanizer: 0.5.3
 gam: 1.22-8
 gam.hp: 0.0-5
 gamCopula: 0.0-8
+gamME: 0.1.0
 gamRR: 0.7.0
 gama: 1.0.3
 gamair: 1.0-2
@@ -18110,6 +18140,7 @@ gcForest: 0.2.7
 gcKrig: 1.1.8
 gcTensor: 1.0.1
 gcbd: 0.2.7
+gcbiplot: 0.3.0
 gcdnet: 1.0.6
 gcemod: 0.4.1
 gcerisk: 19.05.24
@@ -18243,7 +18274,7 @@ generalhoslem: 1.3.4
 generator: 0.1.0
 generics: 0.1.4
 genero: 0.1.0
-geneset: 0.2.8
+geneset: 1.0.0
 genesysr: 2.2.0
 genetic.algo.optimizeR: 0.3.3
 geneticae: 1.0.1
@@ -18866,6 +18897,7 @@ glasso: '1.11'
 glassoFast: 1.0.1
 glassomix: '1.2'
 glasstabs: 0.4.2
+glazelite: 0.1.2
 glba: 0.2.1
 glca: 1.4.2
 glcdp: 1.1.0
@@ -19532,7 +19564,7 @@ harf: 0.1.0
 harmonicmeanp: 3.0.1
 harmonizer: 0.3.2
 harmony: 2.0.5
-harmonydata: 0.3.2
+harmonydata: 0.3.3
 harness: 0.2.0
 harrietr: 0.2.3
 harrypotter: 2.1.2
@@ -19600,7 +19632,7 @@ hdf5r: 1.3.16
 hdf5r.Extra: 0.1.0
 hdflex: 0.3.2
 hdfqlr: 0.6-2
-hdftsa: '1.1'
+hdftsa: '1.2'
 hdi: 0.1-10
 hdiVAR: 1.0.2
 hdlm: 1.3.1
@@ -19780,6 +19812,7 @@ highr: '0.12'
 highriskzone: 1.4.9
 highs: 1.15.1-2
 hightR: 0.3.0
+highway: 1.4.0-1
 higlasso: 0.9.0
 higrad: 0.1.0
 hilbert: 0.2.1
@@ -19956,7 +19989,7 @@ hts: 6.0.3
 htsDegenerateR: 0.1.0
 htsr: 2.1.7
 httk: 3.0.1
-httkexamples: 0.0.1
+httkexamples: 0.0.3
 httpRequest: 0.0.11
 httpcache: 1.2.0
 httpcode: 0.3.0
@@ -20365,6 +20398,7 @@ immunaut: 1.0.3
 immundata: 0.2.0
 immuneSIM: 0.8.7
 immunogenetr: 1.5.0
+immunread: 0.1.0
 imola: 0.5.0
 imp4p: '1.3'
 impARI: 0.0.3
@@ -20380,7 +20414,7 @@ implied: '0.5'
 imply: 0.2.0
 implyr: 0.5.0
 import: 1.3.4
-important: 0.2.1
+important: 0.2.2
 importar: 0.1.1
 importinegi: 1.2.1
 impower133: 1.0.0
@@ -20826,7 +20860,8 @@ ivDiag: 1.0.9
 iva: 0.1.0
 ivaBSS: 1.0.0
 ivbma: '1.05'
-ivcheck: 0.1.2
+ivcheck: 0.1.3
+ivcrtest: 0.2.2
 ivd: 1.0.0
 ivdesc: 1.1.2
 ivdesign: 0.1.0
@@ -21295,6 +21330,7 @@ kubik: 0.3.0
 kuenm2: 0.1.4
 kuiper.2samp: '1.0'
 kulife: 0.1-14
+kultarr: 2.0.0
 kumquat: 1.1.0
 kuniezu: 0.1.3
 kutils: '1.73'
@@ -21398,6 +21434,7 @@ lareshiny: 0.0.3
 largeList: 0.3.1
 largeVis: 0.2.1.1
 largecardinals: 0.1.0
+laridae: 0.1.0
 lars: '1.3'
 lasars: 0.2.1
 laser: 2.4-1
@@ -22482,7 +22519,7 @@ mbir: 1.3.5
 mblm: 0.12.1
 mbmdr: '2.6'
 mbmixture: '0.8'
-mboost: 2.9-14
+mboost: 2.9-15
 mboxr: 0.2.0
 mbr: 0.0.1
 mbrdr: 1.1.1
@@ -22622,7 +22659,7 @@ medAdherence: '1.03'
 medExtractR: 0.4.1
 medSTC: 1.0.0
 medScan: 1.0.2
-meddra.read: 0.0.1
+meddra.read: 0.1.0
 mederrRank: 0.1.0
 medfate: 5.2.0
 medfateland: 3.0.0
@@ -22968,7 +23005,7 @@ mig: '2.0'
 migest: 2.0.6
 mighty.component: 0.2.0
 mighty.metadata: 0.2.1
-migraph: 1.7.2
+migraph: 2.0.0
 migrate: 0.5.1
 migration.indices: 0.3.1
 migrbc: 2.0.9
@@ -23156,6 +23193,7 @@ mixstock: 0.9.5.1
 mixtNB: '1.0'
 mixtime: 0.5.2
 mixtools: 2.0.0.1
+mixtopsis: 0.0.1
 mixtox: 1.5.0
 mixtree: 0.0.1
 mixtur: 1.2.3
@@ -24124,7 +24162,7 @@ nctools: 0.2.0
 ncvar: 1.0-4
 ncvreg: 3.16.0
 nda: 0.3.0
-ndi: 0.2.2
+ndi: 0.2.3
 ndjson: 0.9.1
 ndl: 0.2.18
 ndtv: 0.13.4
@@ -24260,6 +24298,7 @@ neuroUp: 0.3.1
 neurobase: 1.34.0
 neuroblastoma: 2023.9.3
 neurocInstall: 0.12.0
+neurogam: 0.1.1
 neurohcp: 0.12.0
 neuroim: 0.0.6
 neuroim2: 0.19.2
@@ -24294,10 +24333,11 @@ nfcore.utils: 0.0.4
 nfda: 0.2-2
 nfer: 1.1.3
 nfl4th: 1.0.7
+nfldoinkeR: 0.1.0
 nflfastR: 6.0.0
 nflplotR: 1.7.2
 nflreadr: 1.5.1
-nflseedR: 2.0.2
+nflseedR: 2.1.0
 nflverse: 1.0.3
 nftbart: '2.3'
 nga: 1.4-1
@@ -24580,7 +24620,7 @@ novelforestSG: 2.1.0
 novelist: '1.0'
 novelqualcodes: 0.13.5
 noverlap: 1.0-1
-nowcast: 0.1.0
+nowcast: 0.1.1
 nowcastDFM: 1.0.0
 nowcaster: 1.0.1
 nowcasting: 1.1.4
@@ -24615,6 +24655,7 @@ nph: '2.1'
 nphPower: 1.1.0
 nphRCT: 0.1.1
 npi: 0.3.1
+npistat: 0.2.0
 npiv: 0.1.3
 nplplot: '4.7'
 nplr: 0.1-8
@@ -26236,6 +26277,7 @@ pm4py: 1.2.7
 pmap: 0.6.0
 pmartR: 2.5.2
 pmatch: 0.1.4
+pmbfa: 0.1.9
 pmc: 1.0.6
 pmcalibration: 0.2.0
 pmcgd: '1.1'
@@ -27005,7 +27047,7 @@ pxweb: 0.19.2
 pyMTurkR: 1.1.6
 pycno: 1.4.1
 pycnogrid: 0.2.0
-pye: 0.1.0
+pye: 0.1.1
 pyinit: 1.1.5
 pylintR: 0.1.0
 pyramid: '1.5'
@@ -27143,7 +27185,7 @@ qrsvm: 0.2.1
 qryflow: 0.4.0
 qs: 0.27.3
 qs2: 0.5.0
-qshap: 3.0.0
+qshap: 3.1.0
 qsimulatR: 1.1.1
 qslice: 0.4.0
 qsort: 0.2.3
@@ -28952,8 +28994,8 @@ royston: '1.2'
 rpact: 5.0.0
 rpaleoclim: 1.1.0
 rpanel: 1.1-6.4
-rpanelauto: 1.0.0
-rpanelrev: 1.0.0
+rpanelauto: 1.1.0
+rpanelrev: 1.1.0
 rpart: 4.1.27
 rpart.LAD: 0.1.3
 rpart.permutation: 1.01-1
@@ -29216,6 +29258,7 @@ rtimes: 0.5.0
 rtimicropem: 1.4.0
 rtip: 1.1.1
 rtist: 1.0.0
+rtists: 0.1.0
 rtk: 0.2.7
 rtkore: 1.6.13
 rtkpp: 0.9.2
@@ -29277,6 +29320,7 @@ runstats: 1.1.0
 rupturesRcpp: 2.0.0
 rurality: 0.1.1
 rurl: 3.1.0
+rusckersso: 0.1.0
 rusda: 1.0.8
 rush: 1.4.0
 rusk: 0.1.1
@@ -29383,6 +29427,7 @@ sNPLS: 1.0.41
 sRDA: 1.0.0
 sRNAGenetic: 0.1.0
 sROC: 0.1-2
+sRQA: 0.4.0
 sRdpData: 0.1.0
 sSDR: 1.2.0
 sTSD: 0.2.0
@@ -29918,6 +29963,7 @@ selfingTree: '0.2'
 selfmade: '0.1'
 seliNDRIx: 0.1.2
 sem: 3.1-16
+semCTA: 0.1.0
 semEff: 0.7.2
 semEffect: 1.2.3
 semFromKeys: 0.6.0
@@ -30625,6 +30671,7 @@ slanter: 0.2-0
 slap: 2024.4.1
 slash: 0.2.0
 slasso: 1.0.1
+slate: 0.1.2
 slca: 1.4.3
 slcm: 0.1.1
 sld: 1.0.1
@@ -30871,7 +30918,7 @@ someKfwer: '1.2'
 someMTP: 1.4.1.1
 somebm: '0.1'
 somhca: 0.4.0
-sommer: 4.5.27
+sommer: 4.5.32
 somplot: 1.6.4
 somspace: 1.2.4
 sonar: 1.0.2
@@ -31066,6 +31113,7 @@ spatialfusion: 0.7-2
 spatialising: 1.0.0
 spatialkernel: 0.4-23
 spatialkit: 3.0.0
+spatialmllab: 0.1.0
 spatialnbda: '1.0'
 spatialprobit: 1.0.4
 spatialreg: 1.4-3
@@ -32046,7 +32094,7 @@ swaglm: 0.0.1
 swamp: 1.5.1
 swapClass: 1.0.1
 swaprinc: 1.0.1
-swash: 3.1.0
+swash: 3.1.1
 swatches: 0.5.0
 swcEcon: 0.1.0
 swdft: 1.0.0
@@ -32127,6 +32175,7 @@ syntaxr: 0.8.0
 syntenyPlotteR: 1.0.0
 synthACS: 1.7.1
 synthReturn: 1.0.0
+synthcheck: 0.3.0
 synthesis: 1.2.5
 synthesisr: 0.4.1
 synthesizer: 0.6.0
@@ -32252,7 +32301,7 @@ tarchives: 0.3.0
 tardis: 0.1.5
 targeted: 0.9.0
 targets: 1.12.1
-tarpolyglot: 0.3.0
+tarpolyglot: 0.3.1
 taruwind: 0.1.1
 tashu: 0.1.1
 taskPR: '0.34'
@@ -32646,7 +32695,7 @@ tidyheatmaps: 0.2.1
 tidyhte: 1.0.4
 tidyhydat: 1.0.2
 tidyimpute: 0.1.0
-tidyindex: 0.1.0
+tidyindex: 0.2.0
 tidyinftheo: 0.2.1
 tidyjson: 0.3.3.1
 tidyklips: 0.3.0
@@ -32782,6 +32831,7 @@ timsac: 1.3.8-6
 timsr: 0.0.3
 timss8reg: 0.1.0
 tind: 0.2.4
+tines: 0.1.0
 tinkr: 0.3.1
 tinsel: 0.0.1
 tint: 0.1.6
@@ -33489,6 +33539,7 @@ uncertainty: 0.3.0
 uncmbb: 0.2.2
 uncompress: '1.34'
 uncorbets: 0.1.2
+uncovr: 0.1.0
 underdisp: 0.2.1
 understandBPMN: 1.1.1
 undidR: 3.0.3
@@ -33519,7 +33570,7 @@ unifir: 0.2.4
 uniformly: 0.5.0
 uniftest: '1.1'
 unifyR: 1.0.0
-unigd: 0.2.0
+unigd: 1.0.0
 unikn: 1.1.0
 uniml: 0.5.1
 unine: 0.2.0
@@ -33578,6 +33629,7 @@ upwaver: 1.2.1
 uqr: 1.0.0
 uqsa: 0.8.5
 ura: 1.0.1
+urbanmorph: 0.1.0
 urbin: 0.1-18
 urbstatdata: 0.1.0
 urca: 1.3-4
@@ -33865,7 +33917,7 @@ viewscape: 3.0.0
 viewshed3d: 4.0.0
 vigicaen: 2.1.0
 viking: 1.0.2
-villager: 2.0.0
+villager: 2.1.0
 vimcom: 0.9-93
 vimixr: 0.1.3
 vimp: 2.3.6
@@ -33985,7 +34037,7 @@ vov: 0.1.2
 vowels: 1.2-3
 vows: '0.5'
 voxel: 1.3.5
-vpc: 1.2.4
+vpc: 1.3.11
 vprint: '1.5'
 vprr: 0.2.3
 vqtl: 2.0.5
