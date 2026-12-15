@@ -115,7 +115,7 @@ AMAP.Seq: '1.0'
 AMAPVox: 2.4.2
 AMCP: 2.0.0
 AMCTestmakeR: 1.0.0
-AMDconfigurations: 0.4.0
+AMDconfigurations: 0.5.0
 AMGET: '1.0'
 AMIAS: 1.1.0
 AMIM: 1.0.0
@@ -124,7 +124,7 @@ AMModels: 0.1.4
 AMOEBA: '1.1'
 AMORE: 0.2-16
 AMPLE: 1.0.2
-AMR: 3.1.0
+AMR: 3.1.1
 AMRsurveilR: 0.1.0
 AMRvalid: 1.0.0
 ANLP: '1.3'
@@ -225,7 +225,7 @@ AUCRF: '1.1'
 AUKtest: 0.1.0
 AURMC: 0.6.0
 AUtests: '0.99'
-AV1R: 0.1.4.1
+AV1R: 0.1.5
 AVGAS: 0.1.0
 AWAPer: 0.1.46
 AWR: 1.11.189-1
@@ -542,7 +542,7 @@ BCFM: 1.0.0
 BCGcalc: 2.3.1
 BCHM: '1.00'
 BCRA: 2.1.2
-BCSreg: 1.1.1
+BCSreg: 1.2.0
 BCSub: '0.5'
 BCT: '1.3'
 BCellMA: 0.3.4
@@ -588,7 +588,7 @@ BGPhazard: 2.1.1
 BGSIMD: '1.0'
 BGVAR: 2.7.0
 BGmisc: 1.6.0.1
-BH: 1.90.0-1
+BH: 1.93.0-1
 BHAI: 0.99.2
 BHH2: 2016.05.31
 BHMSMAfMRI: '2.3'
@@ -1483,7 +1483,7 @@ Canton: 0.0.8
 Capsule: 0.2.0
 CarbonEL: 0.1-4
 CardiacDP: 0.4.2
-CardioCurveR: 1.0.0
+CardioCurveR: 2.0.0
 CardioDataSets: 0.2.0
 CareDensity: 0.1.0
 CarletonStats: '2.3'
@@ -1685,7 +1685,7 @@ CohensdpLibrary: 0.5.11
 CohortAlgebra: 0.3.1
 CohortCharacteristics: 1.2.0
 CohortConstructor: 0.6.3
-CohortContrast: 1.0.0
+CohortContrast: 1.1.0
 CohortCosts: 0.8.0
 CohortExplorer: 0.1.0
 CohortGenerator: 1.1.1
@@ -2156,7 +2156,7 @@ DOvalidation: 1.1.0
 DPBBM: 0.2.5
 DPCD: 0.0.1
 DPComb: 1.0.1
-DPI: '2026.2'
+DPI: '2026.3'
 DPM.GGM: '0.14'
 DPP: 0.1.2
 DPQ: 0.6-2
@@ -2285,7 +2285,7 @@ DataQualityDashboard: 2.9.1
 DataSetsUni: '0.1'
 DataSetsVerse: 0.1.0
 DataSimilarity: 0.4.0
-DataSpaceR: 1.0.3
+DataSpaceR: 1.0.4
 DataSum: 1.0.0
 DataVisualizations: 1.5.0
 DataViz: 0.2.8
@@ -3688,7 +3688,7 @@ GeneClusterNet: 1.0.1
 GeneCycle: 1.1.6
 GeneF: 1.0.1
 GeneFeST: 1.0.1
-GeneNMF: 0.9.2
+GeneNMF: 1.0.0
 GeneNT: 1.4.1
 GeneNet: 1.2.17
 GenePopStats: 0.1.0
@@ -3785,7 +3785,7 @@ GlobalDeviance: '0.4'
 GlobalFit: '1.2'
 GlobalOptions: 0.1.4
 GmAMisc: 1.2.1
-Gmedian: 1.2.7
+Gmedian: 1.2.8
 Gmisc: 3.4.0
 GmooG: '0.7'
 GmptzCurve: 0.1.0
@@ -4629,7 +4629,7 @@ Keng: 2026.12.1
 KernSmooth: 2.23-27
 KernSmoothIRT: '6.6'
 KernelICA: 2.1.0
-KernelKnn: 1.1.6
+KernelKnn: 1.1.7
 Kernelheaping: 2.3.0
 KeyNubLicDongle: 1.1.1
 Keyboard: 0.1.3
@@ -5153,7 +5153,7 @@ MDgof: 1.3.0
 MDimNormn: 0.8.0
 MDplot: 1.0.1
 MEAanalysis: 0.1.0
-MECfda: 0.3.0
+MECfda: 0.3.1
 MED: 0.1.0
 MEDITS: 0.1.7
 MEDesigns: 1.0.1
@@ -7247,7 +7247,7 @@ R3port: 0.3.1
 R4CouchDB: 0.7.5
 R4GoodPersonalFinances: 1.2.0
 R4HCR: '0.2'
-R4VN: '1.6'
+R4VN: '2.0'
 R4dfp: 0.2-4
 R6: 2.6.1
 R62S3: 1.4.1
@@ -7535,7 +7535,7 @@ RKUM: 0.1.1.1
 RKaggle: 0.1.2
 RKelly: '1.0'
 RKlout: '1.0'
-RKorAPClient: 1.5.1
+RKorAPClient: 1.6.0
 RLMM: 1.14.0
 RLRsim: 3.1-9
 RLT: 3.2.6
@@ -7623,7 +7623,7 @@ ROAuth: 0.9.6
 ROBOSRMSMOTE: 1.0.1
 ROC632: '0.6'
 ROCFTP.MMS: 1.0.1
-ROCModels: 1.0.0
+ROCModels: 1.0.1
 ROCR: 1.0-12
 ROCS: '1.4'
 ROCSI: 0.1.0
@@ -7925,7 +7925,7 @@ RankResponse: 4.0.0
 Rankcluster: 0.98.0
 RankingProject: 0.4.0
 Rapi: 1.0.6
-RapidFuzz: 1.1.1
+RapidFuzz: 1.2.0
 RapidPolygonLookup: 0.1.1
 RapidoPGS: 2.3.2
 Rapp: 0.4.1
@@ -8055,7 +8055,7 @@ RcppArmadillo: 15.8.0-1
 RcppArray: 0.3.1
 RcppBDT: 0.2.8
 RcppBessel: 1.0.1
-RcppBigIntAlgos: 1.1.1
+RcppBigIntAlgos: 1.1.2
 RcppBlaze: 1.0.2
 RcppCCTZ: 0.2.14
 RcppCGAL: 6.2.1.2
@@ -8441,7 +8441,7 @@ RpgSQL: 0.1-6
 Rphylip: 0.1-23
 Rphylopars: 0.3.10
 Rpipedrive: 0.1.1
-RplotterPkg: 0.1.5
+RplotterPkg: 0.1.6
 Rpoet: 1.1.0
 Rpolyhedra: 0.6.0
 Rpoppler: 0.1-3
@@ -8463,7 +8463,7 @@ Rsagacmd: 0.4.3
 Rsampletrees: 1.0.3
 Rsampling: 0.1.1
 Rsconctdply: 0.1.3
-Rsearch: 1.2.1
+Rsearch: 1.2.2
 Rserve: 1.8-19.1
 RserveTS: 0.8.3
 Rsfar: 0.0.1
@@ -8874,7 +8874,7 @@ SPADAR: '1.0'
 SPARQL: '1.16'
 SPARRAfairness: 0.1.0.0
 SPARSEMODr: 1.2.0
-SPARTAAS: 1.2.7
+SPARTAAS: 1.2.8
 SPAS: 2026.12.3
 SPAr: '0.1'
 SPAtest: 3.1.2
@@ -9588,7 +9588,7 @@ SurrogateBMA: '1.0'
 SurrogateOutcome: '1.2'
 SurrogateParadoxTest: '2.2'
 SurrogateRank: '3.0'
-SurrogateRegression: 0.6.0.1
+SurrogateRegression: 0.7.0
 SurrogateRsq: 0.2.1
 SurrogateSeq: '1.1'
 SurrogateTest: '1.3'
@@ -9680,7 +9680,7 @@ TCIU: 1.2.8
 TCPMOR: '1.0'
 TCRconvertR: '1.0'
 TCpRepDesigns: 0.0.2
-TDA: 1.9.4
+TDA: 1.9.4.1
 TDAkit: 0.1.3
 TDAmapper: '1.0'
 TDApplied: 3.0.4
@@ -9900,7 +9900,7 @@ TempleMetrics: 1.2.0
 Temporal: 0.3.0.2
 TemporalForest: 0.1.4
 TemporalGSSA: 1.0.1
-TemporalHazard: 1.4.0
+TemporalHazard: 1.4.2
 TemporalModelR: 0.3.0
 Tendril: 2.0.4
 TensorClustering: 1.0.2
@@ -10955,6 +10955,7 @@ aifeducation: 1.1.6
 aihuman: 1.0.1
 aimPlot: 1.0.0
 aimsir17: 0.0.2
+aindpackin: 0.2.0
 aion: 1.7.1
 air: 0.2.3
 airGR: 1.7.9
@@ -11324,7 +11325,7 @@ ari: 0.3.5
 ariExtra: 0.3.1
 aricode: 1.1.0
 aridagri: 2.1.0
-arima2: 3.4.4
+arima2: 3.5.0
 arimasel: 0.2.0
 arity: 0.2.0
 arkdb: 0.0.20
@@ -13361,6 +13362,7 @@ chromoMap: 4.1.1
 chromoR: '1.0'
 chromote: 0.6.0
 chromseq: 0.1.3
+chromy: 0.2.1
 chron: 2.3-63
 chronicle: '0.3'
 chronicler: 0.3.1
@@ -13683,9 +13685,9 @@ cmpsR: 0.1.2
 cmrdesign: 0.1.0
 cmrutils: 1.3.1
 cms: 0.1.0
-cmsaf: 3.6.0
-cmsafops: 1.4.3
-cmsafvis: 1.3.0
+cmsaf: 3.7.0
+cmsafops: 1.5.0
+cmsafvis: 1.5.1
 cmstatr: 0.10.0
 cmstatrExt: 0.5.0
 cmtest: 0.1-2
@@ -13893,7 +13895,7 @@ commecometrics: 1.1.1
 commentr: 1.0.4
 common: 1.1.5
 commonmark: 2.0.0
-commons: 0.2.0
+commons: 0.2.1
 commonsMath: 1.2.8
 communication: '0.1'
 comorbidPGS: 1.0.0
@@ -13948,7 +13950,7 @@ compound.Cox: '3.33'
 comprehenr: 0.6.10
 compstatr: 0.2.1
 compstatslib: 0.8.0
-compute.es: 0.2-7
+compute.es: 0.3-0
 comradesOO: 0.1.1
 comsimitv: 0.1.5
 comstab: 0.0.3
@@ -14844,7 +14846,7 @@ datamart: 0.5.2
 datamedios: 1.2.3
 datamerge: 1.0.3
 datamods: 1.5.3
-datamonger: 0.2.0
+datamonger: 0.3.1
 datamuseum: 0.1.0
 datana: 1.1.5
 datanugget: 1.5.0
@@ -14945,7 +14947,7 @@ dbnR: 0.8.0
 dbnlearn: 0.1.0
 dbparser: 2.3.0
 dbplot: 0.4.0
-dbplyr: 2.6.0
+dbplyr: 2.6.1
 dbrobust: 1.1.1
 dbscan: 1.3.0
 dbstats: 2.0.3
@@ -15021,7 +15023,7 @@ deaviz: 0.1.0
 debar: 0.1.1
 debest: 0.1.0
 debiasedInference: 0.1.0
-debiasedTrialEmulation: 0.1.2
+debiasedTrialEmulation: 1.1.2
 debkeepr: 0.1.1
 debrief: 0.1.0
 debtkit: 0.1.4
@@ -15600,7 +15602,7 @@ docket: '1.33'
 docketscape: 0.1.0
 docknitr: 1.0.1
 dockr: 0.8.6
-doclingr: 0.1.1
+doclingr: 0.1.2
 doclisting: 0.1.0
 doconv: 0.4.2
 docopt: 0.7.2
@@ -15834,7 +15836,7 @@ dttr2: 0.5.2
 dtts: 0.1.4
 dtw: 1.23-3
 dtwSat: 1.0.0
-dtwclust: 6.0.0
+dtwclust: 6.0.1
 dual: 0.0.6
 dual.spls: 0.1.4
 dualScale: 1.0.0
@@ -15939,7 +15941,7 @@ eCAR: 0.1.2
 eCV: 0.0.2
 eCerto: 0.8.31
 eChem: 1.0.0
-eClosure: 0.9.7
+eClosure: 0.9.8
 eDITH: 1.1.0
 eDMA: 1.5-5
 eDNAfuns: 0.1.0
@@ -15990,7 +15992,7 @@ easyNCDF: 0.1.4
 easyORtables: 0.0.1
 easyPSID: 0.1.3
 easyPubMed: 3.1.6
-easyRasch2: 1.4.0
+easyRasch2: 1.5.0
 easyRaschBayes: 0.4.0
 easyRef: 0.1.0
 easySVG: 0.1.0
@@ -16267,7 +16269,7 @@ elect: 1.2.1
 electedBR: 0.1.0
 elections: 1.0.1
 elections.dtree: 2.0.0
-electionsBR: 0.6.0
+electionsBR: 0.6.1
 electivity: 1.0.2
 electoral: 0.1.4
 electsys21: 0.1.0
@@ -16376,7 +16378,7 @@ english: 1.2-6
 engression: 0.1.6
 engsoccerdata: 0.1.5
 enhancedTtest: 0.1.0
-enhancer: 1.1.3
+enhancer: 1.1.4
 enigma: 0.3.0
 enmSdmX: 1.2.14
 enmpa: 0.2.6
@@ -17159,7 +17161,7 @@ fcirt: 0.2.1
 fcl: 0.1.6
 fclust: 2.1.3
 fcm: 0.1.3
-fcmfd: 0.1.2
+fcmfd: 0.2.0
 fcp: 0.1.0
 fcr: '1.0'
 fcrci: 0.1.0
@@ -17175,7 +17177,7 @@ fda.vi: 1.0.0
 fdaACF: 1.0.0
 fdaMixed: 0.6.1
 fdaMocca: 1.1-0
-fdaPDE: 1.1-24
+fdaPDE: 1.1-26
 fdaPOIFD: 2.0.1
 fdaSP: 1.1.4
 fdacluster: 0.4.2
@@ -17606,6 +17608,7 @@ fontMPlus: 0.1.1
 fontawesome: 0.5.3
 fontcm: '1.2'
 fontquiver: 0.2.1
+foodcalsearches: 0.1.0
 foodingraph: 0.1.0
 foodquotient: 0.1.1
 foodweb: 1-0
@@ -17758,7 +17761,7 @@ frailtypack: 3.8.2
 frair: 0.5.203
 frambgrowth: 0.1.0
 framecleaner: 0.2.1
-framework: 2.0.0
+framework: 2.2.1
 franc: 1.1.4
 frapplot: 0.1.3
 frbf: 1.0.1
@@ -18559,7 +18562,7 @@ ggbreak: 0.2.3
 ggbrick: 0.3.2
 ggbuildr: 0.1.0
 ggbump: 0.1.0
-ggchangepoint: 0.7.0
+ggchangepoint: 0.8.0
 ggcharts: 0.2.1
 ggchord: 0.28.2
 ggchord2: 0.0.1
@@ -18906,7 +18909,7 @@ glasstabs: 0.4.2
 glazelite: 0.2.0
 glba: 0.2.1
 glca: 1.4.2
-glcdp: 1.1.0
+glcdp: 1.3.0
 glcm: 1.6.6
 gld: 2.6.8
 gldist: '2160.2'
@@ -18998,6 +19001,7 @@ glossary: 1.0.0
 glossr: 0.8.0
 glottospace: 0.0.112
 glow: 0.13.0
+glp1searches: 0.1.0
 glpk: 4.8-0.5
 glpkAPI: 1.3.4.1
 glpsol: 0.1.0
@@ -19092,7 +19096,7 @@ gogarch: 0.7-6
 golden: 0.0.4
 goldfish: 1.6.12
 goldi: 1.0.1
-goldilocks: 1.0.0
+goldilocks: 1.1.0
 golem: 1.0.1
 golfastr: 0.3.0
 golfr: 0.1.0
@@ -20388,7 +20392,7 @@ imdR: 0.4.0
 imdbapi: 0.1.0
 imedR: 0.3.3
 imf.data: 0.3.0
-imfapi: 0.1.2
+imfapi: 0.1.3
 imfr: 0.1.9.1
 imfweo: 0.2.0
 imgpalr: 0.4.0
@@ -20401,7 +20405,7 @@ immcp: 1.0.3
 immer: 1.5-13
 immunarch: 0.11.0
 immunaut: 1.0.3
-immundata: 0.2.0
+immundata: 0.3.0
 immuneSIM: 0.8.7
 immunogenetr: 1.5.0
 immunread: 0.1.0
@@ -20995,6 +20999,7 @@ joineRmeta: 0.1.2
 joinery: 1.1.0
 joinet: 1.0.0
 joinless: 0.0.1
+joinpoint: 0.1.0
 joinpointR: 2.0.0
 joinspy: 0.8.3
 joint.Cox: '3.16'
@@ -21021,7 +21026,7 @@ joyn: 0.3.0
 jpcity: 0.3.0
 jpeg: 0.1-12
 jpgrid: 0.4.0
-jpinfect: 2024.2026.18
+jpinfect: 2024.2026.48
 jpmap: 0.1.3
 jpmapdata: 0.1.0
 jpmesh: 2.1.0
@@ -21197,7 +21202,7 @@ kidney.epi: 1.4.0
 kidsides: 0.5.0
 kim: 0.6.4
 kimfilter: 2.0.0
-kimisc: 1.0.1
+kimisc: 1.1.0
 kin.cohort: '0.7'
 kindisperse: 0.10.3
 kindling: 0.3.2
@@ -21933,7 +21938,7 @@ locdiff: '1.4'
 locfdr: 1.1-8
 locfit: 1.5-9.12
 locits: 1.7.8
-loclm: 1.1.0
+loclm: 1.2.0
 locpol: 0.9.0
 locpolExpectile: 0.1.1
 locuszoomr: 1.4.0
@@ -22270,7 +22275,7 @@ malaytextr: 0.1.3
 maldipickr: 1.3.3
 mall: 0.2.0
 mallet: 1.3.0
-malp: 1.1-0
+malp: '1.2'
 malvinas: 0.1.0
 mammalcol: 0.2.9
 managelocalrepo: 0.1.5
@@ -22469,7 +22474,7 @@ matrixCorr: 0.13.0
 matrixLaplacian: '1.0'
 matrixNormal: 0.1.2
 matrixProfile: 0.5.0
-matrixStats: 1.5.0
+matrixStats: 1.6.0
 matrixStrucTest: 1.0.0
 matrixTests: 0.2.3.1
 matrixcalc: 1.0-6
@@ -24193,6 +24198,7 @@ neighbours: 0.1-5
 neighbr: 1.0.3
 neldermead: 1.0-13
 nemBM: 1.00.01
+nemmo: 0.1.1
 nemoR: 0.99.3
 nemsqar: 1.3.0
 nemtr: 0.0.1.0
@@ -24220,7 +24226,7 @@ nestedRanksTest: '0.2'
 nestedcv: 0.9.0
 nestedmodels: 1.1.0
 nestedpp: 0.2.0
-nestedscales: 0.3.0
+nestedscales: 0.4.0
 nestfs: 1.0.3
 nestr: 0.1.2
 net.security: 0.3.0
@@ -24991,7 +24997,7 @@ openCHAID: 0.2.0
 openCR: 2.2.8
 openEBGM: 0.11.0
 openFDA: 0.1.0
-openMSE: 1.0.1
+openMSE: 2.0.0
 openNCAI: 0.2.0
 openNLP: 0.2-8
 openNLPdata: 1.5.3-5
@@ -25689,7 +25695,7 @@ pcv: 1.3.0
 pcvr: 1.4.1
 pdR: 1.9.5
 pdSpecEst: 1.2.6
-pda: 1.3.2
+pda: 1.3.3
 pdc: 1.0.3
 pdcor: '1.4'
 pder: 1.0-2
@@ -25716,6 +25722,7 @@ pdxTrees: 0.5.1
 pdynmc: 0.9.13
 peRiodiCS: 0.5.0
 peRspective: 0.1.1
+peabiru: 0.1.0
 peacesciencer: 1.2.0
 peacots: 1.3.2
 peakPantheR: 1.2.0
@@ -26396,7 +26403,7 @@ polycor: 0.8-2
 polydect: 0.1-2
 polyfreqs: 1.0.2
 polyglot: 0.3.0
-polyglotSQL: 0.1.3
+polyglotSQL: 0.1.4
 polyglotr: 1.7.5
 polyhedralCubature: 1.1.0
 polykde: 1.3.0
@@ -27010,7 +27017,7 @@ pureseqtmr: 1.4.2
 purge: 0.2.1
 purgeR: 1.8.3
 purging: 1.0.0
-purrr: 1.2.2
+purrr: 1.3.0
 purrrlyr: 0.0.10
 purrrogress: 0.1.1
 pushbar: 0.1.0
@@ -27904,7 +27911,7 @@ rconfig: 0.3.1
 rcongresso: 0.4.6
 rconifers: 1.0.7
 rcontroll: 0.1.3
-rconvertu: 1.2.0
+rconvertu: 1.2.2
 rcoreoa: 0.4.0
 rcorpora: 2.0.1
 rcosmo: 1.1.6
@@ -28311,6 +28318,7 @@ repr: 1.1.7
 repra: 0.4.4
 represent: 1.0.1
 representr: 0.1.6
+represolve: 1.0.3
 represtools: 0.1.3
 reprex: 2.1.1
 reproducer: 0.7.0
@@ -28387,7 +28395,7 @@ retentionflow: 0.1.25
 retestR: 0.1.0
 rethinker: 2.0.0
 rethnicity: 0.2.7
-reticulate: 1.47.0
+reticulate: 1.48.0
 retimer: 0.1.3
 retimes: 0.1-2
 retistruct: 0.8.1
@@ -28563,7 +28571,7 @@ ridge: '3.3'
 ridgeBART: 1.0.2
 ridgetorus: 1.1.0
 ridgregextra: 0.1.1
-ridigbio: 0.4.1
+ridigbio: 0.5.0
 ridittools: '0.1'
 riem: 1.0.0
 riemannianStats: 0.2.0
@@ -28653,7 +28661,7 @@ rjd3jars: 0.0.7
 rjd3production: 1.2.0
 rjd3providers: 3.9.0
 rjd3qr: 0.4.2
-rjd3toolkit: 3.9.1
+rjd3toolkit: 3.10.0
 rjd3tramoseats: 3.9.0
 rjd3workspace: 3.9.0
 rjd3x13: 3.9.0
@@ -28906,7 +28914,7 @@ rodham: 0.1.1
 rofanova: 1.0.1
 roger: 1.6-1
 roistats: 0.1.1
-rok: 0.2.0
+rok: 0.2.2
 rolap: 2.5.2
 rolasized: '1.0'
 rolescry: 0.3.1
@@ -29055,7 +29063,7 @@ rprev: 1.1.0
 rprime: 0.1.4
 rprintf: 0.2.1
 rprofile: 0.4.0
-rprojroot: 2.1.1
+rprojroot: 2.1.2
 rprojtree: 1.0.0
 rpsftm: 1.2.9
 rpspanel: 0.1.0
@@ -29075,7 +29083,7 @@ rqdatatable: 1.3.3
 rqlm: 4.5-1
 rqmcmb2: 1.0.2-1
 rqti: 1.4.0
-rqualify: 1.2.0
+rqualify: 1.2.1
 rquasar: 0.1.0
 rquery: 1.5.1
 rquest: 1.1.1
@@ -29111,7 +29119,7 @@ rriskDistributions: 2.1.2
 rrlda: '1.1'
 rrnni: 0.1.1
 rroad: 0.0.5
-rrobot: 0.2.1
+rrobot: 0.3.0
 rromeo: 0.1.1
 rrp: '2.9'
 rrpack: 0.1-14
@@ -29346,7 +29354,7 @@ rvcheck: 0.2.1
 rvec: 1.0.5
 rversions: 3.0.0
 rvertnet: 0.8.4
-rvest: 1.0.5
+rvest: 1.1.0
 rvg: 0.4.2
 rvgtest: 0.7.4
 rviewgraph: 1.4.2
@@ -29408,7 +29416,7 @@ rzig: 1.0.0
 rzmq: 0.9.16
 s2: 1.1.13
 s20x: 3.4.0
-s2dv: 2.3.0
+s2dv: 2.4.0
 s2dverification: 2.10.3
 s2net: 1.0.7
 s3: 1.1.0
@@ -30215,6 +30223,7 @@ sharx: 1.0-7
 shattering: 1.0.7
 shatteringdt: 0.1.0
 shazam: 1.4.0
+sheepdog: 3.4.1
 sheldusr: '0.1'
 shellgame: 0.1.1
 shelltrace: 3.5.1
@@ -30285,7 +30294,7 @@ shinyMonacoEditor: 1.1.0
 shinyNORRRM: 0.8.6
 shinyNextUI: 0.1.0
 shinyNotes: 0.0.3
-shinyOAuth: 0.9.0
+shinyOAuth: 0.9.1
 shinyPredict: 0.1.1
 shinyQueryBuilder: 0.1.0
 shinyRGL: 0.1.0
@@ -30414,7 +30423,7 @@ siRSM: '1.1'
 siar: '4.2'
 siatclust: 1.0.5
 sicegar: 0.3.0
-sicher: 0.2.0
+sicher: 0.3.0
 siconfir: 2.0.3
 siconvr: 0.0.1
 sicure: 0.1.1
@@ -30668,7 +30677,7 @@ skpr: 1.9.2
 sksr: 0.1.0
 skylight: '1.4'
 skymodelr: 0.6.4
-skynet: 1.4.3
+skynet: 1.6.0
 skyscapeR: 2.0.0
 skytrackr: '2.0'
 sla: '0.1'
@@ -31125,7 +31134,7 @@ spatialnbda: '1.0'
 spatialprobit: 1.0.4
 spatialreg: 1.4-3
 spatialreg.hp: 0.0-3
-spatialrisk: 0.8.4
+spatialrisk: 0.8.5
 spatialsample: 0.6.1
 spatialsegregation: '2.45'
 spatialwarnings: 3.1.2
@@ -32059,6 +32068,7 @@ svcGEV: 0.1.0
 svcR: 1.6.5.1
 svcm: 0.1.2
 svd: 0.5.8
+svdpp: 0.1.0
 svdvis: '0.1'
 svdvisual: '1.1'
 svenssonm: 0.1.0
@@ -32584,7 +32594,7 @@ theaitetos: 0.1.1
 thectar: 1.0.0
 theeuh: 0.1.5
 theft: 0.8.4
-theftdlc: 0.2.1
+theftdlc: 0.3.1
 theiaR: 0.4.0
 thematic: 0.1.8
 themescopeR: 0.1.1
@@ -32816,6 +32826,7 @@ timedeppar: 1.0.3
 timefully: 0.1.0
 timeit: 0.2.1
 timekit: 0.3.1
+timeledger: 0.1.0
 timeless: 0.2.4
 timeline: '0.9'
 timelineR: 1.0.0
@@ -33340,7 +33351,7 @@ tsna: 0.3.6
 tsne: 0.2-0
 tsnet: 0.2.0
 tsnetwork: '1.2'
-tsorder: 0.1.0
+tsorder: 0.1.1
 tsoutliers: 0.6-10
 tspmeta: '1.2'
 tspredit: 2.0.787
@@ -33475,6 +33486,7 @@ typed: 0.0.1
 typedjson: 0.1.2
 typehint: 0.1.2
 types: 1.0.0
+typesafer: 0.1.1
 typetracer: 0.2.5
 typr: 0.0.4
 typstable: 0.1.0
@@ -33570,7 +33582,7 @@ uniLasso: '2.11'
 uniPlot: 0.3-1
 uniReg: '1.1'
 uniah: '1.2'
-unicefData: 2.3.0
+unicefData: 3.2.0
 unicol: 0.4.0
 unifDAG: 1.0.4
 unifed: 1.1.6
@@ -33973,7 +33985,7 @@ vismi: 1.0.0
 visor: 0.1.1
 visova: '1.1'
 visreg: 3.0.0
-vistime: 1.3.0
+vistime: 1.3.1
 vistla: 2.1.2
 vistributions: 0.2.2
 visual.kaito: 0.1.0
@@ -34541,7 +34553,7 @@ xgxr: 1.1.6
 xhaz: 2.1.0
 xhmmScripts: '1.1'
 xiacf: 0.6.5
-ximage: 0.1.0
+ximage: 0.2.0
 xkcd: 0.1.1
 xkcdcolors: '1.0'
 xlamisc: 0.5.1
@@ -34580,7 +34592,7 @@ xpectr: 0.4.5
 xplain: 0.2.2
 xplaineff: 0.1.1
 xplainfi: 1.2.0
-xplorerr: 0.2.1
+xplorerr: 0.2.2
 xplus: 1.0.2
 xportr: 0.6.1
 xpose: 0.4.23
@@ -34665,7 +34677,7 @@ yfinancer: 0.1.3
 yfscreen: 0.1.2
 yhat: 2.0-5
 yhatr: 0.15.1
-yieldcurves: 0.1.0
+yieldcurves: 0.1.1
 ykmeans: '1.0'
 yll: 1.0.0
 ymd: 0.1.7
