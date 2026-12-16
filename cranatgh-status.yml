@@ -363,7 +363,7 @@ AnimalSequences: 0.2.0
 AnnoProbe: 0.1.7
 AnnotLists: '1.2'
 AnnotationBustR: '2.0'
-AnnuityRIR: 1.0-0
+AnnuityRIR: 1.1.0
 AnomalyScore: 0.1.3
 AntAngiCool: '1.1'
 AntAngioCOOL: '1.2'
@@ -1105,7 +1105,7 @@ BsMD: '2023.920'
 BsplineQuantReg: 0.2.7
 BsplineQuantRegGui: 0.2.3
 Bstergm: 0.1.0
-BuSuCo: 0.2.0
+BuSuCo: 0.3.0
 Buddle: 2.0.2
 BuildSys: 1.1.2
 BullsEyeR: 0.2.0
@@ -2412,7 +2412,7 @@ Dire: 2.2.0
 DirectEffects: '0.3'
 DirectStandardisation: '1.3'
 DirectedClustering: 1.0.0
-Directional: '8.1'
+Directional: '8.2'
 Directionalkernel: '1.0'
 DirichletRF: 0.2.0
 DirichletReg: 0.7-4
@@ -3641,7 +3641,7 @@ GWlasso: 1.0.2
 GWmodel: 2.4-1
 GWmodelVis: 1.0.1
 GWnnegPCA: 0.0.6
-GWnorm: 1.0.2
+GWnorm: 1.1.0
 GWpcor: 0.1.8
 GWsignif: 1.2.1
 GaDiFPT: '1.0'
@@ -3969,7 +3969,7 @@ HPO.db: '1.2'
 HPOSim: '1.2'
 HPZoneAPI: 1.3.0
 HPbayes: '0.1'
-HQM: '2.2'
+HQM: '2.3'
 HRM: 1.3.0
 HRQoL: '1.0'
 HRRI: 1.0.9
@@ -4098,6 +4098,7 @@ HostSwitch: 0.1.3
 HotDeckImputation: 1.1.0
 Hotelling: 1.0-8
 HotellingEllipse: 1.3.0
+Hozo: 0.1.0
 HumMeth27QCReport: 1.2.14
 HuraultMisc: 1.2.1
 HurreconR: '1.2'
@@ -5391,6 +5392,7 @@ MRgrowth: 0.1.2
 MRmediation: 1.0.1
 MRsurv: '0.2'
 MRwarping: '1.0'
+MSARM: 1.0.1
 MSBStatsData: 0.0.2
 MSBVAR: 0.9-3
 MSCA: 1.4.0
@@ -6424,7 +6426,7 @@ PALMO: 0.1.2
 PAMA: 1.2.0
 PAMhm: 0.1.2
 PAMmisc: 1.14.2
-PAMpal: 1.6.1
+PAMpal: 1.6.3
 PAMscapes: 0.17.2
 PANACEA: 1.1.0
 PANDA: 0.9.9
@@ -8100,7 +8102,7 @@ RcppMsgPack: 0.2.5
 RcppNLoptExample: 0.0.2
 RcppNumerical: 0.7-0
 RcppOctave: 0.18.1
-RcppParallel: 6.2.1
+RcppParallel: 6.2.2
 RcppPlanc: 2.0.16
 RcppProgress: 0.4.2
 RcppQuantuccia: 0.1.4
@@ -8580,6 +8582,7 @@ SARP.moodle: 1.2.3
 SASPECT: 0.1-1
 SAScii: 1.0.2
 SASdates: 0.1.0
+SAShiny: 0.4.1
 SASmarkdown: 0.8.7
 SASmixed: 1.0-5
 SASxport: 1.7.0
@@ -10371,7 +10374,7 @@ WHORiskCalculator: 1.1.0
 WINRPACK: 1.1-0
 WINS: 1.5.1
 WIPF: 0.1.0-4
-WISP.data: 1.0.0
+WISP.data: 1.1.0
 WLasso: '1.0'
 WLinfer: 1.2.0
 WLogit: '2.1'
@@ -10823,7 +10826,7 @@ admiralonco: 1.5.0
 admiralophtha: 1.6.0
 admiralpeds: 0.4.0
 admiralvaccine: 0.6.0
-admisc: '0.42'
+admisc: '0.43'
 admix: 2.6.1
 admixr: 0.9.2
 admixr2: 0.4.2
@@ -10855,7 +10858,7 @@ aeddo: 0.1.1
 aedl: 0.1.0
 aedseo: 1.2.0
 aeflab: 0.1.1
-aelab: 1.2.0
+aelab: 1.3.0
 aemo: 0.4.3
 aersn: 0.2.3
 aesopR: 0.1.0
@@ -11667,7 +11670,7 @@ badp: 0.8.0
 baf: 0.0.4
 baffle: 0.2.2
 bagRboostR: 0.0.2
-bage: 0.10.11
+bage: 0.11.0
 bagged.outliertrees: 1.0.0
 baggedcv: '1.0'
 baggingReserve: 0.2.0
@@ -11722,8 +11725,8 @@ barry: 0.3.0
 barsurf: 0.7.0
 bartBMA: '1.0'
 bartCause: 1.0-10
-bartMachine: 1.4.2
-bartMachineJARs: 1.2.2
+bartMachine: 1.4.4
+bartMachineJARs: 1.2.4
 bartMan: 0.2.1
 bartXViz: 1.0.11
 bartcs: 1.3.0
@@ -12021,7 +12024,7 @@ betaper: 1.1-3
 betareg: 3.2-6
 betaregscale: 3.1.1
 betas: 0.1.1
-betaselectr: 0.2.4
+betaselectr: 0.2.5
 betategarch: '3.4'
 betbetter: 0.1.0
 betfairly: '1.2'
@@ -12139,7 +12142,7 @@ bigparallelr: 0.3.2
 bigpca: '1.1'
 bigreadr: 0.2.5
 bigrf: 0.1-11
-bigrquery: 1.6.2
+bigrquery: 1.6.3
 bigrquerystorage: 1.3.1
 bigsimr: 0.12.0
 bigsnpr: 1.12.21
@@ -12221,13 +12224,13 @@ bioRad: 0.13.0
 bioSNR: '1.0'
 bioacoustics: 0.2.10
 bioassays: 1.0.1
-biobouncer: 0.1.4
+biobouncer: 0.3.0
 biobricks: 0.2.2
 biocharkit: 0.3.0
 biocharkitgui: 0.3.1
-bioclients: 0.1.1
+bioclients: 0.2.0
 bioclim: 0.4.0
-biocohort: 0.1.1
+biocohort: 0.2.0
 biocompute: 1.1.1
 biodosetools: 3.7.2
 biofetchR: 0.1.2
@@ -12237,7 +12240,7 @@ biogeo: '1.0'
 biogeom: 1.5.2
 biogram: 1.6.3
 biogrowth: 1.0.8
-biohttp: 0.1.2
+biohttp: 0.2.0
 bioimagetools: 1.1.9
 bioinactivation: 1.3.1
 biokNN: 0.1.0
@@ -12323,7 +12326,7 @@ biwt: 1.0.1
 bizdays: 1.0.19
 bizicount: 1.3.4
 bjscrapeR: 0.1.0
-bkmr: 0.2.2
+bkmr: 0.2.3
 bkmrhat: 1.1.7
 blackbox: 1.1.54
 blackmarbler: 0.2.7
@@ -12441,6 +12444,7 @@ bnspatial: 1.1.1
 bnstruct: 1.0.15
 bnviewer: 0.1.7
 boa: 1.1.9
+bocel: 0.1.0
 boclust: 0.1.2
 bodenmiller: 0.1.1
 bodsr: 0.1.0
@@ -13508,7 +13512,7 @@ clifford: 1.2-0-2
 clifro: 3.2-5
 clikcorr: '1.0'
 clim.pact: 2.3-10
-clim4health: 0.1.1
+clim4health: 0.1.2
 climabr: 0.1.0
 climaemet: 1.6.0
 climate: 1.4.2
@@ -14027,7 +14031,7 @@ conformalpvalue: 0.1.0
 confoundr: '1.2'
 confoundvis: 0.4.3
 confreq: 1.7.0-7
-congress: 0.1.0
+congress: 0.1.1
 congressbr: 0.2.2
 conicfit: 1.0.4
 conics: '0.3'
@@ -14190,7 +14194,7 @@ corrRF: 1.1.0
 corrViz: 0.1.0
 corrarray: 1.2.0
 corrcoverage: 1.2.1
-correctR: 0.3.1
+correctR: 0.4.0
 correctedAUC: 0.0.3
 correctedWS: 0.1.0
 correctref: 0.0.2
@@ -14250,7 +14254,7 @@ countland: 0.1.2
 countmaskr: 0.1.1
 countprop: 1.1.1
 countries: 1.2.5
-countryatlas: 4.0.0
+countryatlas: 5.0.0
 countrycode: 1.9.0
 countryscales: 0.3.0
 countsplit: 4.0.0
@@ -14397,7 +14401,7 @@ crayon: 1.5.3
 crayons: 0.0.4
 crbcc: 0.1.0
 crblocks: 1.0-0
-crc32c: 0.0.3
+crc32c: 0.0.4
 crch: 1.2-3
 crctStepdown: 0.5.3
 cre.dcf: 0.0.5
@@ -14901,7 +14905,7 @@ datetimeoffset: 1.0.0
 datetimeutils: 0.6-6
 datetoiso: 1.2.1
 dateutils: 0.1.5
-datey: 0.1.3
+datey: 0.2.0
 datom: 0.2.0
 datoramar: 0.1.0
 datos: 0.5.1
@@ -15233,7 +15237,7 @@ detzrcr: 0.3.3
 devEMF: '4.6'
 devFunc: '0.1'
 devRate: 0.2.6
-devianLM: 1.1.1
+devianLM: 1.1.2
 devkit: 1.0.0
 devoid: 0.1.2
 devtoolbox: 0.2.0
@@ -15752,7 +15756,7 @@ dropout: 2.2.0
 droptest: 0.1.3
 drord: 1.0.1
 drought: '1.2'
-droughtevents: 0.1.0
+droughtevents: 0.2.0
 drpop: 0.0.3
 drrglm: 0.4.0
 drsmooth: 1.9.0
@@ -16048,7 +16052,7 @@ ebmstate: 0.1.5
 ebnm: 1.1-42
 ebrahim.gof: 3.1.0
 ebreg: 0.1.3
-ebvcube: 0.5.3
+ebvcube: 0.6.0
 ebx: 1.0.0
 ec50estimator: 1.0.0
 ecan: 0.3.0
@@ -16457,7 +16461,7 @@ epichains: 0.1.1
 epicmodel: 0.2.1
 epicontacts: 1.1.4
 epidata: 0.4.0
-epidatr: 1.4.0
+epidatr: 1.5.0
 epidemia: 1.0.0
 epidesc: 0.1.0
 epidict: 0.3.0
@@ -17883,6 +17887,7 @@ funIHC: 0.1.1
 funLBM: 2.3.1
 funMoDisco: 1.1.5
 funModeling: 1.9.6
+funRecover: 0.1.0
 funStatTest: 1.0.3
 funbarRF: 1.0.2
 funbiogeo: 0.0.1
@@ -19283,7 +19288,7 @@ greeks: 1.5.6
 greenAlgoR: 0.3.0
 greenR: 0.0.1.8
 greenSD: 0.2.2
-greenbook: 0.2.0
+greenbook: 0.3.0
 greenclust: 1.1.1
 greencrab.toolkit: '0.2'
 greenfeedr: 1.3.1
@@ -19882,7 +19887,7 @@ hmmTensor: 0.1.0
 hmma: 1.1.0
 hmmhdd: '1.0'
 hmmm: 1.0-5
-hmmr: 1.0-1
+hmmr: 1.0-2
 hmrc: 0.4.1
 hms: 1.1.4
 hmsidwR: 1.1.2
@@ -20097,6 +20102,7 @@ hypergraph.sizing: 1.0.1
 hyperoverlap: 1.1.4
 hypersampleplan: 0.1.1
 hypertext: 1.4.0
+hyperutils: 0.2.8
 hypervolume: 3.1.7
 hyphenatr: 0.3.0
 hypoRF: 1.0.1
@@ -20165,7 +20171,7 @@ iNZightRegression: 1.3.5
 iNZightTS: 2.0.4
 iNZightTools: 2.0.4
 iNextPD: 0.3.2
-iPEB: 0.1.1
+iPEB: 0.2.0
 iPRISM: 0.1.1
 iPRSue: 1.0.0
 iRF: 2.0.0
@@ -21397,6 +21403,7 @@ laercio: 1.0-1
 lagdynamics: 0.35.0
 lagged: 0.3.2
 lago: 0.1-1
+lagprotest: 0.9.1
 lagsarlmtree: 1.0-2
 lakefetch: 0.1.14
 lakemorpho: 1.3.2
@@ -22152,7 +22159,7 @@ lvmcomp: '1.2'
 lvmisc: 0.1.2
 lvnet: 0.3.5
 lvplot: 0.2.2
-lwbgt: 1.2.1
+lwbgt: 1.5.0
 lwc2022: 1.0.1
 lwgeom: 0.2-17
 lwpls: 0.3.0
@@ -22665,7 +22672,7 @@ mechkar: 1.14.6
 meconetcomp: 0.7.1
 mecor: 1.0.0
 mecoturn: 0.3.1
-mectx: 1.1.1
+mectx: 1.2.0
 medAdherence: '1.03'
 medExtractR: 0.4.1
 medSTC: 1.0.0
@@ -23539,7 +23546,7 @@ morepls: 0.2.1
 morestopwords: 0.2.0
 morf: 1.0.0
 morgenstemning: '1.0'
-mori: 0.2.2
+mori: 0.3.0
 morph: 2.0.0
 morphErr: 1.0.0
 morphemepiece: 1.2.3
@@ -24207,7 +24214,7 @@ neo4jshell: 0.1.2
 neo4r: 0.1.4
 neodistr: 0.1.2
 neojags: 0.1.8
-neonOS: 1.1.0
+neonOS: 1.2.0
 neonPlantEcology: 1.6.1
 neonSoilFlux: 4.0.1
 neonUtilities: 4.1.1
@@ -24599,7 +24606,7 @@ nordstatExtras: 0.1.0
 norgeo: 2.3.1
 norm: 1.0-11.1
 norm2: 2.0.4
-normalblockr: 1.0.0
+normalblockr: 1.1.0
 normaliseR: 0.1.2
 normality: 0.0.4
 normalize: 0.2.0
@@ -24787,7 +24794,7 @@ oaPlots: 0.0.25
 oai: 0.4.0
 oaii: 0.5.0
 oak: 0.2.3
-oalasso: 1.0.0
+oalasso: 1.0.1
 oapackage: 2.0.23
 oaqc: 2.0.0
 oasis: 3.0.4
@@ -25232,7 +25239,7 @@ osscontribs: 0.1.0
 osum: 0.1.0
 ot: 0.2.0
 otTensor: 0.99.0
-otargen: 2.0.1
+otargen: 3.0.0
 otel: 0.3.0
 otelsdk: 0.3.0
 otinference: 0.1.0
@@ -26239,7 +26246,7 @@ plotly: 4.12.1
 plotlyGeoAssets: 0.0.2
 plotmm: 0.1.2
 plotmo: 3.7.1
-plotomics: 0.1.0
+plotomics: 0.3.0
 plotor: 1.1.0
 plotpc: 1.0.4
 plotprotein: '1.0'
@@ -26707,7 +26714,7 @@ previsionio: 11.7.0
 prevtoinc: 0.12.1
 prewas: 1.1.1
 priceR: 1.0.4
-pricelevels: 1.4.0
+pricelevels: 1.5.0
 pricesensitivitymeter: 1.3.3
 prider: 1.0.6
 pridit: 1.1.1
@@ -26949,7 +26956,7 @@ psychmetadata: 1.0.0
 psychnets: 0.8.2
 psycho: 0.6.2
 psychometric: '2.4'
-psychomix: 1.1-10
+psychomix: 1.2-0
 psychonetrics: 0.17.8
 psychotools: 0.7-9
 psychotree: 0.16-3
@@ -27650,7 +27657,7 @@ random.polychor.pa: 1.1.4-5
 randomForest: 4.7-1.2
 randomForest.ddR: 0.1.2
 randomForestExplainer: 0.10.1
-randomForestRHF: 2.1.0
+randomForestRHF: 2.2.0
 randomForestSGT: 2.0.0
 randomForestSRC: 3.10.0
 randomForestVIP: 0.1.3
@@ -27900,6 +27907,7 @@ rcodeagent: 0.1.0
 rcoder: 0.3.0
 rcoins: 0.4.0
 rcol: 0.2.0
+rcolapi: 0.0.2
 rcollectadhd: '0.8'
 rcolors: 0.1.0
 rcompanion: 2.5.4
@@ -28585,7 +28593,7 @@ rifttable: 0.7.3
 rigr: 1.0.10
 riingo: 0.3.1
 rijkspalette: 1.0.2
-rim: 0.9.0
+rim: 0.9.1
 rimage: 0.5-8.2
 rimu: '0.6'
 rinat: 0.1.10
@@ -29260,6 +29268,7 @@ rtf: 0.4-15
 rtfbs: 0.3.15
 rtfqc: 0.1.15
 rtgstat: 0.3.6
+rthologs: '26.0'
 rticles: '0.27'
 rticulate: 2.2.0
 rtiddlywiki: 0.5.2
@@ -29446,7 +29455,7 @@ sRQA: 0.4.0
 sRdpData: 0.1.0
 sSDR: 1.2.0
 sTSD: 0.2.0
-sTiles: 2026.10.19
+sTiles: 2026.12.14
 sValues: 0.1.8
 saCI: 0.1.0
 saasCNV: 0.3.4
@@ -31021,7 +31030,7 @@ spaci: 0.2.0
 spacodiR: 0.13.0115
 spacom: 1.0-5
 spacyr: 1.4.0
-spada: 0.1.9
+spada: 0.1.10
 spaero: 0.6.0
 spagmix: 0.4-2
 spam: 2.11-4
@@ -31427,6 +31436,7 @@ srppp: 2.0.3
 srr: 1.1.0
 srsbench: '0.1'
 srt: 1.0.4
+srtcleanerfr: 1.0.0
 srvyr: 1.3.1
 ss3sim: 1.0.3
 ssBartik: 0.1.1
@@ -31614,7 +31624,7 @@ statisR: 1.0.1
 statisfactory: 1.0.4
 statisticalModeling: 0.3.0
 statlingua: 0.1.0
-statmod: 1.5.2
+statmod: 1.5.3
 statnet: '2019.6'
 statnet.common: 4.13.0
 statnetWeb: 0.6.1
@@ -31983,7 +31993,7 @@ surveil: 0.3.0
 surveillance: 1.27.0
 survex: 1.2.0
 survexp.fr: '1.4'
-survextrap: 1.0.1
+survextrap: 1.0.2
 survey: '4.5'
 surveyCV: 0.2.0
 surveyNG: '0.3'
@@ -32468,7 +32478,7 @@ tern.gee: 0.1.6
 tern.mmrm: 0.3.4
 tern.rbmi: 0.1.6
 ternvis: '1.3'
-terra: 1.9-60
+terra: 1.9-62
 terrainmeshr: 1.0.1
 terrainr: 0.7.6
 terralink: 1.8.2
@@ -32476,7 +32486,7 @@ tesouror: 0.3.2
 tessellation: 2.3.0
 tesselle: 1.7.0
 tesseract: 5.3.1
-test.assessr: 2.1.3
+test.assessr: 2.1.4
 test2norm: 0.3.0.1
 testCompareR: 1.1.1
 testComplexity: 0.1.1
@@ -32593,7 +32603,7 @@ theRefdate: 1.1.0
 theaitetos: 0.1.1
 thectar: 1.0.0
 theeuh: 0.1.5
-theft: 0.8.4
+theft: 0.9.2
 theftdlc: 0.3.1
 theiaR: 0.4.0
 thematic: 0.1.8
@@ -32694,7 +32704,7 @@ tidyedgar: 1.0.1
 tidyestimate: 1.1.1
 tidyextreme: 1.0.0
 tidyfast: 0.4.0
-tidyfault: 0.2.0
+tidyfault: 0.2.1
 tidyfinance: 1.0.0
 tidyfit: 0.7.4
 tidyformula: 0.1.0
@@ -33630,7 +33640,7 @@ unsystation: 0.2.1
 untb: 1.7-7-1
 unusualprofile: 0.1.4
 unvotes: 0.3.0
-unvs.med: 1.2.0
+unvs.med: 2.0.0
 uotm: 0.1.6
 upclass: '2.0'
 updateme: 0.1.0
@@ -33689,7 +33699,7 @@ ushr: 0.2.3
 usincometaxes: 0.7.1
 uskew: 0.11-3
 uskewFactors: '2.0'
-usl: 3.0.4
+usl: 3.1.1
 usmap: 1.0.0
 usmapdata: 1.1.0
 usportsR: 1.1.0
