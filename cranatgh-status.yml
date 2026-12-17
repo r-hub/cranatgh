@@ -3210,7 +3210,7 @@ FitAR: '1.94'
 FitARMA: 1.6.1
 FitDynMix: 1.0.2
 FitUltD: 3.1.0
-FitVerse: 1.0-6
+FitVerse: 1.1-0
 FixSeqMTP: 0.1.2
 FixedPoint: 0.6.3
 FjordLight: 1.0.1
@@ -4604,7 +4604,7 @@ KPC: 0.1.4
 KQM: 1.1.1
 KRIG: 0.1.0
 KRIS: 1.1.14
-KRLS: 1.7-1
+KRLS: 1.7-3
 KRMM: '1.0'
 KRONX: 0.1.0
 KSA: 0.1.0
@@ -4724,6 +4724,7 @@ LEAP: '0.2'
 LEAPFrOG: 1.0.7
 LEAVcore: 0.1.0
 LEGIT: 1.4.1
+LEWIS: 0.1.0
 LEdecomp: 1.0.14
 LFApp: 1.4.2
 LFDR.MLE: 1.0.1
@@ -6266,6 +6267,7 @@ OWEAdesign: 0.6.0
 Oarray: 1.4-9
 OasisR: 3.1.1
 Observation: 0.3.0
+OccurrenceCleaner: 0.3.0
 OceanTracer: 1.0.2
 OceanView: 1.0.8
 OddsPlotty: 1.0.2
@@ -7519,7 +7521,7 @@ RInside: 0.2.19
 RItools: 0.3-5
 RJDBC: 0.2-10
 RJDemetra: 0.2.8
-RJSDMX: 3.9.0
+RJSDMX: 3.10.1
 RJSONIO: 2.0.5
 RJSONLD: 1.0.3
 RJSplot: '2.7'
@@ -7961,7 +7963,7 @@ RbyExample: 0.0.100
 RcamelsCL: 0.2-0
 Rcan: 1.3.93
 Rcapture: 1.4-4
-Rcatch22: 0.2.5
+Rcatch22: 1.0.0
 RcausalEGM: 0.3.3
 Rcell: 1.3-2
 RcellData: 1.3-2
@@ -9577,7 +9579,7 @@ SuperGauss: 2.0.4
 SuperLearner: 2.0-43
 SuperPCA: 0.4.0
 SuperRanker: 1.2.1
-SuperSurv: 0.1.9
+SuperSurv: 0.1.10
 SuperpixelImageSegmentation: 1.0.6
 Superpower: 0.2.4.1
 SuppDists: 1.1-9.9
@@ -11027,6 +11029,7 @@ allofus: 1.3.0
 allometric: 2.3.0
 allometry: 0.2.0
 allomr: 0.3.0
+allostaticR: 0.1.0
 alluvial: 0.1-2
 alm: 0.4.0
 almanac: 1.0.1
@@ -13167,7 +13170,7 @@ censuspyrID: 1.0.2
 censusr: 0.0.4
 censusxy: 1.1.1
 censys: 0.1.0
-centerline: 0.2.5
+centerline: 0.3.0
 centiserve: 1.0.0
 centr: 0.2.4
 centralplot: 0.1.0
@@ -14586,7 +14589,7 @@ ctsemOMX: 2.0.1
 ctsfeatures: 1.2.2
 ctsmTMB: 1.1.1
 ctv: 1.0-1
-ctxR: 1.1.3
+ctxR: 1.2.0
 ctypesio: 0.1.3
 cuRe: 1.1.1
 cuadramelo: 1.0.0
@@ -15070,7 +15073,7 @@ deepImp: 1.2.0
 deepMOU: 0.1.1
 deepNN: '1.2'
 deepRstudio: 0.0.9
-deepSTRAPP: 1.1.1
+deepSTRAPP: 1.1.2
 deepboost: 0.1.6
 deepdep: 0.4.4
 deepdive: 1.0.4
@@ -15186,6 +15189,7 @@ depth.plot: '0.1'
 depthR: 0.1.8
 depthTools: '0.7'
 dequer: 2.0-2
+derank: 0.1.2
 deriva: 0.2.0
 derivmkts: 0.2.5.1
 derrick: 0.1.1
@@ -15938,7 +15942,7 @@ dyntaper: '1.1'
 dynutils: 1.0.13
 dynwrap: 1.3.0
 e1071: 1.7-17
-e2tree: 1.2.0
+e2tree: 1.3.1
 eAnalytics: '0.4'
 eBsc: '4.17'
 eCAR: 0.1.2
@@ -16328,7 +16332,7 @@ emg: 1.0.9
 emhawkes: 1.0.3
 emil: 2.2.10
 emld: 0.5.3
-emln: 1.3.0
+emln: 1.3.1
 emma: 0.1-0
 emme2: '0.9'
 emmeans: 2.0.5
@@ -18806,7 +18810,7 @@ ggsurvfit: 1.2.1
 ggswim: 0.1.0
 ggswissmaps: 0.1.2
 ggtaichi: 0.3.0
-ggtangle: 0.1.6
+ggtangle: 0.1.7
 ggtaxplot: 0.0.1
 ggtea: 0.1.1
 ggtern: 4.0.0
@@ -19901,6 +19905,7 @@ hobbs: 0.4.5
 hoboR: 1.1.0
 hockeyR: 1.3.0
 hockeystick: 1.0.0
+hodgerank: 0.1.0
 hof: '0.1'
 hogsvdR: '0.1'
 holdem: '1.2'
@@ -21884,7 +21889,7 @@ lmerTest: 3.2-1
 lmeresampler: 0.2.4
 lmf: 1.2.1
 lmfor: '1.7'
-lmhelprs: 0.4.5
+lmhelprs: 0.4.6
 lmkCHK: 1.0.0
 lmls: 0.1.1
 lmm: '1.5'
@@ -22719,7 +22724,7 @@ meltt: 0.4.3
 melviewr: 0.0.1
 mem: '2.19'
 memapp: '2.16'
-meme: 0.2.4
+meme: 0.2.5
 memery: 0.6.0
 memga: 0.1.0
 memgene: 1.0.3
@@ -23081,7 +23086,7 @@ minipdf: 0.2.7
 minired: 1.0.1
 minirocketR: 0.1.0
 minorparties: 1.0.0
-minpack.lm: 1.2-4
+minpack.lm: 1.3-0
 minqa: 1.2.8
 minque: 2.0.0
 minsample1: 0.1.0
@@ -23282,6 +23287,7 @@ mlr3automl: 0.1.0
 mlr3batchmark: 0.2.2
 mlr3benchmark: 0.1.8
 mlr3cluster: 0.7.0
+mlr3cmprsk: 0.0.9
 mlr3data: 0.9.0
 mlr3db: 0.7.3
 mlr3fairness: 0.4.0
@@ -23425,7 +23431,7 @@ modelSSE: 0.1-3
 modelSelection: 1.0.7
 modelStudio: 3.1.2
 modelbased: 0.19.0
-modelbpp: 0.4.0
+modelbpp: 0.4.1
 modelc: 1.0.0.0
 modelcardr: 0.1.0
 modelcf: 2.1.1
@@ -28671,7 +28677,7 @@ rjd3providers: 3.10.0
 rjd3qr: 0.4.2
 rjd3toolkit: 3.10.0
 rjd3tramoseats: 3.10.0
-rjd3workspace: 3.9.0
+rjd3workspace: 3.10.0
 rjd3x13: 3.10.0
 rjd3xjars: 0.1.2
 rjdmarkdown: 0.2.3
@@ -30056,7 +30062,7 @@ sensmediation: 0.3.1
 sensobol: 1.2.0
 sensorLeak: 0.1.0
 sensors4plumes: 0.9.3
-sensortowerR: 2.1.0
+sensortowerR: 2.2.0
 sensory: '1.1'
 senstrat: 1.0.3
 sentencepiece: 0.2.5
@@ -30345,7 +30351,7 @@ shinydbauth: 1.0.0.1
 shinydisconnect: 0.1.1
 shinydlplot: 0.1.4
 shinydrive: 0.1.5
-shinyds: 0.7.3
+shinyds: 0.8.0
 shinyelectron: 0.3.0
 shinyfa: 0.0.1
 shinyfilter: 0.1.1
@@ -32314,6 +32320,10 @@ tamd: 1.0.2
 tame: 0.2.1
 tampaBayOpenData: 0.1.0
 tanaka: 0.4.0
+tandemlogbook: 0.1.1
+tandemparity: 0.1.1
+tandempdv: 0.1.3
+tandemverse: 0.1.1
 tangles: 2.0.1
 tangram: 0.8.3
 tangram.pipe: 1.1.2
@@ -33213,7 +33223,7 @@ treesitter.r: 1.3.0
 treesliceR: 1.1.0
 treespace: 1.1.4.4
 treestartr: 0.1.0
-treestats: 1.71.13
+treestats: 1.75.16
 treestructure: 1.0.1
 treethresh: 0.1-11
 treetop: 0.0.5
@@ -34667,7 +34677,7 @@ yaleBraille: 0.2.3
 yamaa: 0.6.2
 yaml: 2.3.12
 yaml12: 0.2.0
-yamlet: 1.5.0
+yamlet: 1.6.0
 yamlme: 0.1.2
 yap: 0.1.1
 yaps: 1.2.5
