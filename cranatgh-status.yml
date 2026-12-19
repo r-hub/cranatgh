@@ -1007,7 +1007,7 @@ BioUtils: 0.1.3
 BioVenn: 1.1.3
 BioVizSeq: 1.0.5
 BioWorldR: 0.1.0
-BiocManager: 1.30.27
+BiocManager: 1.30.28
 Biocomb: '0.4'
 Biodem: '0.5'
 BiodiversityR: 2.18-1
@@ -2200,7 +2200,7 @@ DSDRM: 0.1.3
 DSFM: 1.0.1
 DSGEr: 1.3.1
 DSI: 1.8.0
-DSIR: 0.15.0
+DSIR: 1.0.0
 DSL: 0.1-7
 DSLite: 1.5.0
 DSMolgenisArmadillo: 4.0.3
@@ -4979,6 +4979,7 @@ LogRegEquiv: 0.1.5
 LogicForest: 2.1.6
 LogicOpt: 1.0.0
 LogicReg: 1.6.6
+LogisNormIntegral: 0.2.10
 LogisticCopula: 0.1.0
 LogisticCurveFitting: 0.1.0
 LogisticDx: '0.3'
@@ -5965,6 +5966,7 @@ NHSDataDictionaRy: 1.2.5
 NHSRdatasets: 1.0.0
 NHSRplotthedots: 0.2.3
 NHSRwaitinglist: 0.1.2
+NHSWaitRisk: 0.1.0
 NIMAA: 0.2.2
 NIPTeR: 1.0.2
 NIRStat: '1.1'
@@ -7971,7 +7973,7 @@ Rcan: 1.3.93
 Rcapture: 1.4-4
 Rcatch22: 1.0.0
 RcausalEGM: 0.3.3
-Rcausality: 0.0.12
+Rcausality: 0.0.13
 Rcell: 1.3-2
 RcellData: 1.3-2
 RcensusPkg: 0.1.5
@@ -10125,7 +10127,7 @@ UBL: 0.0.9
 UBStats: 0.4.3
 UBayFS: '1.0'
 UCR.ColumnNames: 0.1.0
-UCSCXenaShiny: 2.2.1
+UCSCXenaShiny: 2.3.0
 UCSCXenaTools: 1.7.0
 UComp: 7.0.0
 UEI: 0.1.0
@@ -10196,6 +10198,7 @@ UnitTrans: 0.2.0
 Unitary: 0.3.11
 UnivRNG: 1.2.3
 UniversalCVI: 2.0.0
+UniversalShrink: 0.1.1
 Uno: 2.9.3-1
 UnplanSimon: 0.1.0
 UpAndDownPlots: 0.5.0
@@ -10270,7 +10273,7 @@ VLMC: 1.4-6
 VLMCX: '1.0'
 VLTimeCausality: 0.1.5
 VMDML: 0.1.1
-VMDecomp: 1.0.2
+VMDecomp: 1.0.3
 VNDesign: 0.1.0
 VNM: '7.1'
 VOSONDash: 0.5.7
@@ -10994,7 +10997,7 @@ aka: 0.2.0
 akc: 0.9.9.3
 akiFlagger: 0.3.0
 akima: 0.6-3.6
-akin: 0.3.7
+akin: 0.3.8
 akmbiclust: 0.1.0
 akmeans: '1.1'
 akmedoids: 1.3.0
@@ -11327,6 +11330,7 @@ arf: 0.2.5
 arf3DS4: 2.5-10
 arfima: 1.8-2
 arg: 0.2.1
+argitect: 0.1.0
 argminCS: 1.1.0
 argo: 3.0.3
 argoFloats: 1.0.11
@@ -13189,7 +13193,7 @@ cents: 0.1-41
 cepR: 0.1.2
 cepiigeodist: '0.1'
 cepip: 0.1.0
-cepiweek: 0.2.0
+cepiweek: 0.3.0
 cepp: '1.7'
 cepreader: 1.3-0
 cepumd: 2.1.0
@@ -14774,7 +14778,7 @@ daiquiri: 1.2.1
 daisytools: 1.0.1
 dalmatian: 1.0.0
 daltoolbox: 1.5.757
-daltoolboxdp: 1.12.767
+daltoolboxdp: 1.12.767.1
 dam: 0.0.1
 damAOI: '0.1'
 dampack: 1.0.2.1000
@@ -14996,7 +15000,7 @@ dcmodifydb: 0.3.1
 dcmr: '1.0'
 dcmstan: 0.1.2
 dcorBSS: 1.0-1
-dcorVS: '1.1'
+dcorVS: '1.2'
 dcortools: 0.2.2
 dcov: 0.1.1
 dcsvm: 0.0.1
@@ -16697,7 +16701,7 @@ evanverse: 0.5.1
 evapoRe: 1.0.1
 evbsreg: 1.2.3
 evclass: 2.0.2
-evclust: 2.0.3
+evclust: 2.0.4
 evd: 2.3-7.1
 evdbayes: 1.1-3
 eve: '1.2'
@@ -16743,7 +16747,7 @@ evolved: 1.0.0
 evoper: 0.7.0
 evora: '1.0'
 evprof: 1.2.0
-evreg: 1.1.1
+evreg: 1.1.2
 evsim: 1.7.1
 evt0: 1.1.5
 evtclass: '1.0'
@@ -17078,7 +17082,7 @@ fastRhockey: 1.0.0
 fastSOM: 1.0.1
 fastStat: '1.4'
 fastTS: 1.0.3
-fastText: 1.0.8
+fastText: 1.0.9
 fastTextR: 2.1.1
 fastTopics: 0.7-38
 fastVAR: 1.2.1
@@ -17497,6 +17501,7 @@ flexCWM: '1.92'
 flexCausal: 0.1.0
 flexCountReg: 1.0.0
 flexCrossHaz: '0.2'
+flexFD: '1.0'
 flexFitR: 1.2.4
 flexIC: 0.1.4
 flexMatch: 0.1.0
@@ -17826,6 +17831,7 @@ fresh: 0.2.2
 freshr: 1.0.2
 frheritage: 0.1.2
 frictionless: 2.0.1
+friendlycells: 1.0.0
 friendlynumber: 1.0.0
 friends: 0.1.0
 frite: 0.1.0
@@ -18618,6 +18624,7 @@ gge: '1.11'
 ggeasy: 0.1.6
 ggedit: 0.4.1
 ggeffects: 2.4.0
+ggelato: 0.1.0
 ggenealogy: 1.0.3
 ggerror: 1.0.0
 ggetho: 0.3.7
@@ -18951,7 +18958,7 @@ glm2: 1.2.1
 glm4: 0.1.0
 glmBfp: 0.0-60
 glmMisrep: 0.1.3
-glmSTARMA: 1.1.0
+glmSTARMA: 1.2.0
 glmaag: 0.0.6
 glmbayes: 0.9.75
 glmbayesCore: 0.5.4
@@ -21306,7 +21313,7 @@ knockoff: 0.3.6
 knor: 0.0-7
 knorm: '1.0'
 knotR: 1.0-4
-kntnr: 0.4.4
+kntnr: 0.5.0
 koRpus: 0.13-9
 koRpus.lang.en: 0.1-4
 kobe: 1.3.2
@@ -22272,7 +22279,7 @@ magrittr: 2.0.5
 maic: 0.1.4
 maicChecks: 0.3.0
 maicplus: 0.1.2
-maidr: 0.5.0
+maidr: 0.6.1
 mail: '1.0'
 mailR: '0.8'
 mailchimpR: 0.1.0
@@ -22408,6 +22415,7 @@ marginaleffects: 1.0.0
 marginalizedRisk: 2024.5-17
 marginalmodelplots: 0.4.2
 marginme: 0.1.2
+marginplyr: 0.1.0
 margins: 0.3.28
 marima: '2.2'
 marimekko: 0.1.0
@@ -22904,6 +22912,7 @@ metricsgraphics: 0.9.0
 metrictrails: 1.0.0
 metrix: 1.1.0
 metro: 0.9.3
+metrodag: 0.3.0
 metropolis: 0.1.8
 metrosp: 2.1.0
 metrumrg: '5.55'
@@ -23299,7 +23308,7 @@ mlr3: 1.8.0
 mlr3automl: 0.1.0
 mlr3batchmark: 0.2.2
 mlr3benchmark: 0.1.8
-mlr3cluster: 0.7.0
+mlr3cluster: 0.8.0
 mlr3cmprsk: 0.0.9
 mlr3data: 0.9.0
 mlr3db: 0.7.3
@@ -23456,6 +23465,7 @@ modeldiagramR: 0.2.1
 modelenv: 0.2.0
 modelfactory: 1.0.0
 modelfree: 1.2.1
+modelgate: 0.7.0
 modelgrid: 1.2.0
 modelimpact: 1.1.0
 modelimportance: 0.1.0
@@ -25987,7 +25997,7 @@ phonics: 1.4.0
 phontrast: 2.5.0
 phoring: 0.1.0
 phosphoricons: 0.2.1
-photobiology: 0.14.3
+photobiology: 0.14.4
 photobiologyFilters: 0.6.1
 photobiologyInOut: 0.4.33
 photobiologyLEDs: 0.5.3
@@ -28651,7 +28661,7 @@ riskCommunicator: 1.0.1
 riskParityPortfolio: 0.2.2
 riskPredictClustData: 0.2.7
 riskR: '1.1'
-riskRegression: 2026.03.11
+riskRegression: 2026.12.19
 riskSimul: 0.1.2
 riskclustr: 0.4.1
 riskdiff: 0.3.0
@@ -29260,7 +29270,7 @@ rsurvstat: 0.1.5
 rsvd: 2.0.0
 rsvddpd: 1.0.1
 rsvg: 2.7.0
-rswipl: 10.1.16
+rswipl: 11.1.2
 rsyncrosim: 2.1.13
 rsyntax: 0.1.4
 rsynthbio: 4.2.3
@@ -30496,6 +30506,7 @@ sigora: 3.2.0
 sigr: 1.1.5
 sigugr: 1.0.0
 siie: 0.4.0
+sikdr: 0.1.0
 siland: 3.0.2
 silentema: 1.0.0
 silicate: 0.7.2
@@ -32020,6 +32031,7 @@ survexp.fr: '1.4'
 survextrap: 1.0.2
 survey: '4.5'
 surveyCV: 0.2.0
+surveyIDmasker: 0.3.2
 surveyNG: '0.3'
 surveyPrev: 2.0.0
 surveySimR: 0.1.0
@@ -32041,7 +32053,7 @@ surveytidy: 0.6.2
 surveyverse: 0.1.1
 surveyvoi: 1.1.1
 survidm: 1.3.3
-survinger: 0.1.1.1
+survinger: 0.1.2
 surviv: 0.1.3
 survivALL: 0.9.3
 survival: 3.8-13
@@ -33196,8 +33208,9 @@ traveltime: 1.0.0
 traveltimeR: 1.3.1
 trawl: 0.2.2
 trc: '0.2'
+trca: 0.1.0
 trdist: 1.0.1
-treasury: 0.7.0
+treasury: 0.7.1
 treasuryTR: 0.1.6
 treatSens: 2.1.3
 treats: 1.1.6
@@ -33543,7 +33556,7 @@ ubair: 1.1.1
 ubci: 0.0.5
 ubeR: 0.1.4
 ubiquity: 2.1.0
-ubms: 1.2.9
+ubms: 1.2.10
 ucbthesis: '1.0'
 uchardet: 1.1.1
 uci: 1.0.0
@@ -34573,7 +34586,7 @@ xegaDfGene: 1.0.0.10
 xegaGaGene: 1.0.0.8
 xegaGeGene: 1.0.0.3
 xegaGpGene: 1.0.0.3
-xegaMigration: 0.5.0.4
+xegaMigration: 0.5.0.5
 xegaPermGene: 1.0.0.2
 xegaPopulation: 1.0.0.18
 xegaSelectGene: 1.0.0.5
