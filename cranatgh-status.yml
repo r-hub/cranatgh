@@ -1095,7 +1095,7 @@ BrazilCrime: 0.4.0
 BrazilDataAPI: 0.3.0
 BrazilMet: 0.5.0
 BreakPoints: '1.2'
-BreedReliabR: 0.1.2
+BreedReliabR: 0.1.3
 BreedingSchemeLanguage: 0.9.6
 Brobdingnag: 1.3-1
 BrokenAdaptiveRidge: 1.0.2
@@ -1755,6 +1755,7 @@ ComplexAnalysis: '1.0'
 ComplexUpset: 1.3.3
 CompositeReliability: 1.0.3
 Compositional: '8.6'
+CompositionalCRSE: '1.0'
 CompositionalClust: '1.4'
 CompositionalHDDA: '1.0'
 CompositionalLASSO: '1.1'
@@ -3777,7 +3778,7 @@ GimmeMyStats: 1.0.0
 Gini: 0.1.0
 GiniDecompLY: 1.0.2
 GiniDistance: 0.1.1
-GiniWegNeg: 1.0.1
+GiniWegNeg: 1.0.2
 GitAI: 0.1.4
 GitStats: 2.5.2
 Giza: '1.0'
@@ -4011,6 +4012,7 @@ HVT: 26.1.3
 HW.pval: '1.0'
 HWEBayes: '1.4'
 HWEintrinsic: 1.2.3
+HWInfoLSTM: 0.1.0
 HWxtest: 1.1.9
 HYDROCAL: 1.0.0
 HYPEtools: 1.6.9
@@ -5261,7 +5263,7 @@ ML2Pvae: 1.0.0.1
 MLBC: 0.2.2
 MLCIRTwithin: 2.1.2
 MLCM: 0.4.4
-MLCOPULA: 1.1.1
+MLCOPULA: 1.1.2
 MLCausal: 0.1.0
 MLDA: '2.0'
 MLDAShiny: 0.1.0
@@ -6989,6 +6991,7 @@ PoweR: 1.1.4
 PoweREST: 0.1.2
 Power2Stage: 0.5-4
 PowerNormal: 1.2.0
+PowerRanger: 0.1.2
 PowerSDI: 1.0.0
 PowerTOST: 1.5-7
 PowerUpR: 1.1.0
@@ -9872,6 +9875,7 @@ TUWmodel: 1.1-1
 TUvalues: 1.3.0
 TVMM: 3.2.1
 TVMVP: 1.0.5
+TVSurvBART: 0.0.4
 TVsMiss: 0.1.1
 TWIX: 0.2.19
 TWW: 0.1.0
@@ -11901,7 +11905,7 @@ bazar: 1.0.11
 bbdetection: '1.0'
 bbefkr: '4.2'
 bbemkr: '2.0'
-bbk: 0.14.0
+bbk: 0.15.0
 bbknnR: 2.0.2
 bbl: 1.0.0
 bbmix: 1.0.0
@@ -12533,6 +12537,7 @@ bootfs: 1.4.2
 bootkmeans: 1.0.0
 bootmlm: 0.1.1
 bootnet: 1.9.1
+bootqcc: 0.1.0
 bootruin: 1.2-4
 bootsPLS: 1.1.2
 bootspecdens: '3.0'
@@ -12707,6 +12712,7 @@ bspm: 0.6.0
 bspmma: 0.1-2
 bsreg: 0.0.2
 bssbinom: 1.0.0
+bssd: 0.5.2
 bssm: 2.0.3
 bssn: '1.0'
 bst: 0.3-24
@@ -14943,7 +14949,7 @@ daymetr: 1.7.1
 days2lessons: 1.0.0
 dazdiff: 0.1.0
 db.r: 0.1.3
-db2pq: 0.0.4
+db2pq: 0.0.5
 dbConnect: '1.0'
 dbEmpLikeGOF: 1.2.4
 dbEmpLikeNorm: 1.0.0
@@ -15279,7 +15285,7 @@ dfeR: 2.0.0
 dfexpand: 0.0.2
 dfexplore: 0.2.1
 dfidx: 0.2-0
-dflimit: 0.4.0
+dflimit: 0.6.0
 dfmeta: 1.0.0
 dfmirroR: 2.2.0
 dfms: 1.0.1
@@ -15321,6 +15327,7 @@ diagL1: 1.0.1
 diagcounts: 0.1.0
 diagis: 0.2.3
 diagmeta: 0.5-1
+diagnosticSummary: 0.1.0
 diagonals: 6.4.0
 diagram: 1.6.5
 dialectR: '1.0'
@@ -16410,7 +16417,7 @@ enmpa: 0.2.6
 ennet: 0.2.2
 enpls: 6.1.1
 enrichR: '3.4'
-enrichedrf: 0.1.0
+enrichedrf: 0.1.2
 enrichit: 0.2.8
 enrichvs: 0.0.5
 enrichwith: '0.6'
@@ -17953,6 +17960,7 @@ fuseMLR: 0.0.4
 fusedMGM: 0.1.2
 fusedTree: 1.1.1
 fusedest: 1.3.1
+fusednet: 0.2.1
 fusen: 0.7.2
 fuser: 1.0.1
 fusionchartsR: 1.2.0
@@ -19007,6 +19015,7 @@ glmpathcr: 1.0.10
 glmpca: 0.2.0
 glmperm: 1.0-5
 glmpermu: 0.0.1
+glmseg: 0.1.0
 glmtlp: 2.0.3
 glmtoolbox: 0.1.12
 glmtrans: 2.1.0
@@ -19622,7 +19631,7 @@ hassediagrams: '3.0'
 hatchR: 1.0.1
 hatemicoint: 1.1.0
 hatsurvey: 1.1.1
-havel: 0.1.2
+havel: 0.1.3
 haven: 2.6.1
 hawkes: 0.0-4
 hawkesbow: 1.0.3
@@ -21053,6 +21062,7 @@ jordan: 1.0-6-1
 josaplay: 0.1.3
 jose: 3.0.0
 jot: 0.0.5
+jouriepi: 1.0.0
 journalR: 0.6.0
 journalabbr: 0.4.3
 joyn: 0.3.0
@@ -21103,6 +21113,7 @@ jti: 1.0.0
 jtools: 2.3.2
 jtrans: 0.2.1
 jubilee: 0.3.3
+judgeaudit: 0.1.0
 jug: 0.1.7
 juicedown: 0.1.2
 juicr: '0.2'
@@ -21561,6 +21572,7 @@ lbm: 0.9.0.2
 lboxcox: 2.0.1
 lbreg: '1.3'
 lbugr: 0.1.1
+lcamate: 0.1.1
 lcars: 0.4.1
 lcc: 3.2.2
 lcd: 0.7-3
@@ -22727,6 +22739,7 @@ meditations: 1.0.1
 medmod: 1.2.0
 medparser: 0.2.0
 medrxivr: 0.1.4
+medsamplesize: 0.1.0
 meedr: 0.0.2
 meerva: 0.2-2
 meetupapi: 0.1.0
@@ -23890,6 +23903,7 @@ multigraph: '1.0'
 multigraphr: 0.2.0
 multigroup: 0.4.5
 multigroup.vaccine: 0.1.2
+multihazard: 0.1.0
 multilandr: 1.0.0
 multilateral: 1.0.0
 multilaterals: '2.0'
@@ -24176,7 +24190,7 @@ nauf: 1.1.0
 navigation: 0.0.2
 navigatr: 0.2.1
 nawtilus: 0.1.4
-naxp: 0.1.0
+naxp: 0.2.0
 nbTransmission: 1.2.0
 nbapalettes: 0.1.0
 nbc4va: '1.2'
@@ -27924,7 +27938,7 @@ rcheology: 4.6.1.0
 rchess: '0.1'
 rchie: 1.0.2
 rchime: 0.1.3
-rchroma: 0.2.0
+rchroma: 0.3.0
 rcicr: 1.6.1
 rciplot: 0.1.1
 rcites: 1.3.0
@@ -28010,6 +28024,7 @@ rdhte: 0.2.0
 rdi: 1.0.0
 rdian: 0.1.1
 rdist: 0.0.6
+rdittools: 0.1.0
 rdiversity: 2.4.0
 rdkitpyr: 0.2.1
 rdlearn: 0.1.1
@@ -32717,7 +32732,7 @@ tidyRSS: 2.0.7
 tidySEM: 0.3.0
 tidySummaries: 0.1.0
 tidyUSDA: 0.4.1
-tidyactuarial: 0.2.1
+tidyactuarial: 0.2.2
 tidyaudit: 0.2.1
 tidybayes: 3.0.7
 tidybins: 0.1.2
@@ -33937,7 +33952,7 @@ vegan: 2.7-8
 vegan3d: 1.4-1
 vegawidget: 0.5.0
 vegclust: 2.0.3
-vegdata: 1.9.18
+vegdata: 2.0.0
 vegetablesSriLanka: 1.1.0
 vegetarian: '1.2'
 vegperiod: 0.4.1
@@ -34434,7 +34449,7 @@ witness: '1.2'
 wizaRdry: 0.6.16
 wjake: 1.1.0
 wk: 0.9.5
-wkNNMI: 1.0.0
+wkNNMI: 1.0.1
 wkb: 0.4-0
 wklsr: 0.2.6
 wkpool: 0.5.0
@@ -34594,7 +34609,7 @@ xegaMigration: 0.5.0.5
 xegaPermGene: 1.0.0.2
 xegaPopulation: 1.0.0.18
 xegaSelectGene: 1.0.0.5
-xemd: 0.2.0
+xemd: 0.2.1
 xergm: 1.8.3
 xergm.common: 1.7.8
 xesreadR: 0.2.3
